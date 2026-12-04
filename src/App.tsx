@@ -26,6 +26,12 @@ import { HandsomenessCertificate } from "./components/love/HandsomenessCertifica
 
 import { ReasonsILoveYou } from "./components/love/ReasonsILoveYou";
 
+import { TrophyCabinet } from "./components/love/TrophyCabinet";
+
+import { FishComparison } from "./components/ranking/FishComparison";
+
+import { LegendaryProfile } from "./components/ranking/LegendaryProfile";
+
 import "./App.css";
 
 export function App(): HTMLElement {
@@ -51,6 +57,10 @@ export function App(): HTMLElement {
 
   OceanSearch(),
 
+  FishComparison(),
+
+  LegendaryProfile(),
+
   Wardrobe(),
 
   PermanentStats(),
@@ -58,6 +68,8 @@ export function App(): HTMLElement {
   HandsomenessCertificate(),
 
   ReasonsILoveYou(),
+
+  TrophyCabinet(),
 
   Achievements(),
 

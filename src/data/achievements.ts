@@ -1,6 +1,7 @@
 import type { Achievement } from "../types/achievement";
 import type { FishState } from "../types/fish";
 import { reasonsILoveYou } from "./reasonsILoveYou";
+import { competitors } from "./competitors";
 
 export function getTotalAffection(
   state: Readonly<FishState>
@@ -296,5 +297,100 @@ export const achievements: Achievement[] = [
 
   getProgress: (state) =>
     state.discoveredReasons.length,
+},
+{
+  id: "not-even-close",
+  icon: "🐟",
+  name: "Not even close",
+
+  description:
+    "Complete your first fish comparison.",
+
+  category: "Beauty and fashion",
+
+  target: 1,
+
+  getProgress: (state) =>
+    state.fishComparisons,
+},
+
+{
+  id: "only-one-favourite",
+  icon: "🌊",
+  name: "Plenty of fish, only one favourite",
+
+  description:
+    "Compare against 5 different male fish.",
+
+  category: "Beauty and fashion",
+
+  target: 5,
+
+  getProgress: (state) =>
+    state.comparedFish.length,
+},
+
+{
+  id: "reigning-champion",
+  icon: "👑",
+  name: "Still the reigning champion",
+
+  description:
+    "Compare against 10 different male fish.",
+
+  category: "Beauty and fashion",
+
+  target: 10,
+
+  getProgress: (state) =>
+    state.comparedFish.length,
+},
+
+{
+  id: "everything-in-one-fish",
+  icon: "🏆",
+  name: "Everything in One Fish",
+
+  description:
+    "Compare against every male fish challenger.",
+
+  category: "Beauty and fashion",
+
+  target: competitors.length,
+
+  getProgress: (state) =>
+    state.comparedFish.length,
+},
+
+{
+  id: "complete-package",
+  icon: "💍",
+  name: "The Complete Package",
+
+  description:
+    "Complete 50 fish comparisons.",
+
+  category: "Beauty and fashion",
+
+  target: 50,
+
+  getProgress: (state) =>
+    state.fishComparisons,
+},
+
+{
+  id: "always-number-one",
+  icon: "♾️",
+  name: "Always my number one",
+
+  description:
+    "Complete 100 fish comparisons.",
+
+  category: "Beauty and fashion",
+
+  target: 100,
+
+  getProgress: (state) =>
+    state.fishComparisons,
 },
 ];

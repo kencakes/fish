@@ -1,0 +1,481 @@
+/* ========================================
+   TROPHY CABINET
+======================================== */
+
+.trophy-cabinet {
+  position: relative;
+
+  margin: 28px 0;
+  padding: 28px 22px;
+
+  border: 1px solid #d9bf92;
+  border-radius: 22px;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf6,
+    #fff3df
+  );
+
+  color: #98703e;
+
+  box-shadow:
+    0 8px 25px #98744e15,
+    inset 0 0 25px #ffffff50;
+
+  text-align: center;
+}
+
+.trophy-cabinet-crown {
+  margin-bottom: 12px;
+
+  color: #b7985e;
+  font-size: 46px;
+
+  text-shadow: 0 3px 8px #c5a57235;
+}
+
+.trophy-cabinet-title {
+  margin: 14px 0 10px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 2.6rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.trophy-cabinet-subtitle {
+  color: #a58a69;
+
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ========================================
+   TROPHY DISPLAY CASE
+======================================== */
+
+.trophy-display {
+  margin: 24px 0;
+  padding: 15px;
+
+  border: 1px solid #dfc7a6;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    145deg,
+    #f6ebd6,
+    #eee0c3
+  );
+
+  box-shadow:
+    inset 0 3px 12px #98744e10,
+    inset 0 0 20px #ffffff40;
+}
+
+.trophy-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+/* ========================================
+   INDIVIDUAL TROPHY CARDS
+======================================== */
+
+.trophy-button {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+
+  min-height: 155px;
+  min-width: 0;
+
+  padding: 16px 8px 12px;
+
+  border: 1px solid #e4d1ad;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    160deg,
+    #fffdf7,
+    #fff5e3
+  );
+
+  color: #98703e;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.trophy-button:hover {
+  transform: translateY(-4px);
+
+  border-color: #c5a572;
+
+  box-shadow: 0 6px 15px #98744e18;
+}
+
+.trophy-button--selected {
+  border-color: #bc9857;
+
+  background: linear-gradient(
+    145deg,
+    #fff4d5,
+    #f6e2b2
+  );
+
+  box-shadow:
+    inset 0 0 0 1px #bc9857,
+    0 4px 12px #b7985e20;
+}
+
+/* ========================================
+   TROPHY ICON
+======================================== */
+
+.trophy-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 62px;
+
+  font-size: 45px;
+  line-height: 1;
+
+  filter: drop-shadow(0 5px 5px #98744e30);
+
+  transition: transform 0.3s ease;
+
+  user-select: none;
+}
+
+.trophy-button:hover .trophy-icon {
+  transform: translateY(-4px) scale(1.08);
+}
+
+.trophy-button--selected .trophy-icon {
+  animation: trophy-glimmer
+    3s ease-in-out infinite;
+}
+
+/* ========================================
+   GOLDEN TROPHY PEDESTALS
+======================================== */
+
+.trophy-pedestal {
+  width: 75%;
+  max-width: 90px;
+
+  margin-top: -6px;
+  margin-bottom: 4px;
+}
+
+.trophy-pedestal-top {
+  width: 85%;
+  height: 6px;
+
+  margin: 0 auto;
+
+  border-radius: 3px 3px 0 0;
+
+  background: linear-gradient(
+    90deg,
+    #b78b47,
+    #e8c87d,
+    #b78b47
+  );
+}
+
+.trophy-pedestal-base {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 15px;
+
+  border: 1px solid #94703f;
+  border-radius: 3px;
+
+  background: linear-gradient(
+    #b88e56,
+    #946d40
+  );
+
+  box-shadow: 0 3px 5px #98744e20;
+}
+
+.trophy-pedestal-plaque {
+  display: grid;
+  place-items: center;
+
+  width: 45%;
+  height: 9px;
+
+  border-radius: 1px;
+
+  background: #e8d09a;
+
+  color: #98703e;
+  font-size: 7px;
+  line-height: 1;
+}
+
+/* ========================================
+   TROPHY NAME AND STATUS
+======================================== */
+
+.trophy-name {
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.trophy-awarded {
+  margin-top: auto;
+
+  color: #a58a69;
+  font-size: 0.6rem;
+}
+
+/* ========================================
+   SELECTED TROPHY DETAILS
+======================================== */
+
+.trophy-details {
+  min-height: 245px;
+
+  margin: 24px 0;
+  padding: 24px 20px;
+
+  border: 1px solid #dfc7a6;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf9,
+    #fff8eb
+  );
+
+  box-shadow: 0 5px 15px #98744e0a;
+}
+
+.trophy-details-icon {
+  margin-bottom: 12px;
+
+  font-size: 52px;
+
+  filter: drop-shadow(
+    0 5px 8px #b7985e30
+  );
+}
+
+.trophy-details-rank {
+  color: #a68b61;
+
+  font-size: 0.65rem;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.trophy-details-name {
+  margin: 12px 0;
+
+  color: #98703e;
+
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.trophy-details-message {
+  max-width: 420px;
+
+  margin: 0 auto;
+
+  color: var(--rosewood);
+
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.trophy-details-divider {
+  width: 75%;
+  height: 1px;
+
+  margin: 20px auto;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d9bf92,
+    transparent
+  );
+}
+
+.trophy-details-validity {
+  color: #a58a69;
+  font-size: 0.7rem;
+}
+
+.trophy-details--revealed {
+  animation: trophy-reveal
+    0.6s ease-out;
+}
+
+/* ========================================
+   PERMANENT AWARD COUNTER
+======================================== */
+
+.trophy-cabinet-counter {
+  margin: 20px 0 10px;
+
+  color: #98703e;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.trophy-cabinet-track {
+  height: 7px;
+
+  overflow: hidden;
+  border-radius: 20px;
+
+  background: #eee0c3;
+}
+
+.trophy-cabinet-fill {
+  width: 100%;
+  height: 100%;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    90deg,
+    #c5a572,
+    #e2c581,
+    #c5a572
+  );
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.trophy-cabinet-footer {
+  margin: 20px auto 0;
+
+  max-width: 400px;
+
+  color: #a58a69;
+
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes trophy-glimmer {
+  0%,
+  100% {
+    filter: drop-shadow(
+      0 3px 5px #b7985e30
+    );
+  }
+
+  50% {
+    filter: drop-shadow(
+      0 0 12px #e8c87d
+    );
+
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes trophy-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .trophy-cabinet {
+    padding: 24px 14px;
+  }
+
+  .trophy-display {
+    padding: 8px;
+  }
+
+  .trophy-grid {
+    gap: 7px;
+  }
+
+  .trophy-button {
+    min-height: 140px;
+    padding: 12px 5px;
+  }
+
+  .trophy-icon {
+    height: 48px;
+    font-size: 35px;
+  }
+
+  .trophy-name {
+    font-size: 0.65rem;
+  }
+
+  .trophy-details {
+    padding: 20px 15px;
+  }
+
+  .trophy-details-message {
+    font-size: 1.2rem;
+  }
+
+  .trophy-details-name {
+    font-size: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trophy-button--selected .trophy-icon,
+  .trophy-details--revealed {
+    animation: none;
+  }
+}

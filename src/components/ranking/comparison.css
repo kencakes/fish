@@ -1,0 +1,1308 @@
+/* ========================================
+   MAIN COMPARISON SECTION
+======================================== */
+
+.fish-comparison {
+  position: relative;
+
+  margin: 28px 0;
+  padding: 28px 22px;
+
+  border: 1px solid #e5c4d2;
+  border-radius: 22px;
+
+  background: linear-gradient(
+    145deg,
+    #fffafb,
+    #fff0f6
+  );
+
+  color: #854d69;
+
+  box-shadow: 0 8px 25px #aa648012;
+
+  text-align: center;
+}
+
+.fish-comparison [hidden],
+.legendary-profile [hidden] {
+  display: none !important;
+}
+
+.comparison-title {
+  margin: 14px 0 10px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 500;
+}
+
+.comparison-subtitle {
+  color: #a17d8e;
+
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* ========================================
+   COMPARISON ARENA
+======================================== */
+
+.comparison-arena {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 16px;
+
+  margin: 25px 0 12px;
+}
+
+.comparison-character {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  min-width: 0;
+
+  padding: 18px 12px;
+
+  border: 1px solid;
+  border-radius: 16px;
+}
+
+.champion-card {
+  border-color: #d9bf92;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf5,
+    #fff0d3
+  );
+
+  color: #98703e;
+
+  box-shadow: 0 5px 15px #98744e12;
+}
+
+.challenger-card {
+  border-color: #b9d1d5;
+
+  background: linear-gradient(
+    145deg,
+    #f5fbfb,
+    #e0eff1
+  );
+
+  color: #547b86;
+}
+
+.comparison-versus {
+  position: absolute;
+  z-index: 5;
+
+  top: 42%;
+  left: 50%;
+
+  display: grid;
+  place-items: center;
+
+  width: 35px;
+  height: 35px;
+
+  border: 1px solid #e5c4d2;
+  border-radius: 50%;
+
+  background: #fffafb;
+
+  color: #a17d8e;
+
+  font-size: 0.7rem;
+  font-weight: 800;
+
+  box-shadow: 0 3px 8px #854d6920;
+
+  transform: translate(-50%, -50%);
+}
+
+.comparison-character-icon {
+  margin-bottom: 10px;
+
+  font-size: 32px;
+}
+
+.comparison-character-label {
+  min-height: 25px;
+
+  font-size: 0.6rem;
+  font-weight: 700;
+
+  letter-spacing: 1.2px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+/* ========================================
+   FISH PORTRAITS
+======================================== */
+
+.comparison-portrait {
+  position: relative;
+
+  display: grid;
+  place-items: center;
+
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  margin: 10px 0;
+}
+
+.champion-portrait {
+  background: radial-gradient(
+    ellipse,
+    #e9c46b50,
+    transparent 70%
+  );
+}
+
+.challenger-portrait {
+  background: radial-gradient(
+    ellipse,
+    #98c5ce40,
+    transparent 70%
+  );
+}
+
+.comparison-champion-image,
+.comparison-challenger-image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  filter: drop-shadow(
+    0 8px 8px #00000015
+  );
+
+  animation: comparison-fish-float
+    4s ease-in-out infinite;
+}
+
+.comparison-sparkle {
+  position: absolute;
+  z-index: 2;
+
+  color: #c5a572;
+
+  font-size: 20px;
+
+  animation: comparison-twinkle
+    2.5s ease-in-out infinite;
+
+  pointer-events: none;
+}
+
+.sparkle-a {
+  top: 8%;
+  right: 5%;
+}
+
+.sparkle-b {
+  bottom: 8%;
+  left: 5%;
+
+  animation-delay: -1s;
+}
+
+/* Temporary fish before PNGs are added. */
+
+.challenger-fallback {
+  position: relative;
+
+  display: grid;
+  place-items: center;
+
+  width: 100%;
+  height: 100%;
+
+  animation: comparison-fish-float
+    4s ease-in-out infinite;
+}
+
+.challenger-fallback-fish {
+  font-size: clamp(48px, 12vw, 100px);
+
+  filter: drop-shadow(
+    0 6px 6px #547b8620
+  );
+}
+
+.challenger-fallback-accessory {
+  position: absolute;
+
+  right: 10%;
+  bottom: 10%;
+
+  font-size: 32px;
+}
+
+/* ========================================
+   CHARACTER DETAILS
+======================================== */
+
+.comparison-character-name {
+  margin: 8px 0;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(1.1rem, 4vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.comparison-rarity {
+  font-size: 0.7rem;
+
+  opacity: 0.8;
+}
+
+.comparison-rating {
+  margin: 15px 0;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(1.5rem, 5vw, 2.3rem);
+  font-weight: 700;
+}
+
+.comparison-specialty {
+  width: 100%;
+
+  margin-top: auto;
+  padding: 10px 6px;
+
+  border-radius: 8px;
+
+  background: #ffffff65;
+
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.challenger-description {
+  min-height: 30px;
+
+  color: #72939d;
+
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* ========================================
+   CHALLENGER SELECTION
+======================================== */
+
+.challenger-selection-title {
+  margin: 22px 0 15px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.challenger-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 8px;
+}
+
+.challenger-button {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-height: 90px;
+  min-width: 0;
+
+  padding: 12px 6px;
+
+  border: 1px solid #edcedb;
+  border-radius: 12px;
+
+  background: #fffafb;
+
+  color: #854d69;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.challenger-button:hover:not(:disabled) {
+  transform: translateY(-3px);
+
+  background: #ffe8f0;
+}
+
+.challenger-button--selected {
+  border-color: #bf789c;
+
+  background: #f4cfdf;
+
+  box-shadow: inset 0 0 0 1px #bf789c;
+}
+
+.challenger-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.challenger-button-icon {
+  font-size: 27px;
+  line-height: 1.2;
+}
+
+.challenger-button-name {
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.4;
+
+  overflow-wrap: anywhere;
+}
+
+.challenger-compared-check {
+  position: absolute;
+
+  top: 5px;
+  right: 6px;
+
+  color: #98703e;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+/* ========================================
+   COMPARE BUTTONS
+======================================== */
+
+.comparison-start-button,
+.comparison-next-button,
+.comparison-expand-button {
+  display: block;
+
+  width: 100%;
+  padding: 14px;
+
+  border: 1px solid #dda7bf;
+  border-radius: 12px;
+
+  color: #854d69;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.comparison-start-button {
+  margin-top: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #f3c9dc,
+    #f9e3ed
+  );
+}
+
+.comparison-start-button:hover {
+  background: #f0bdd4;
+}
+
+.comparison-start-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.comparison-next-button,
+.comparison-expand-button {
+  margin-top: 18px;
+
+  background: #ffffff70;
+}
+
+.comparison-next-button:hover,
+.comparison-expand-button:hover {
+  background: #ffe4ef;
+}
+
+/* ========================================
+   ANIMATED ANALYSIS
+======================================== */
+
+.comparison-analysis {
+  margin-top: 20px;
+  padding: 24px 16px;
+
+  border: 1px solid #cbdde1;
+  border-radius: 14px;
+
+  background: #eef7f7;
+
+  color: #487989;
+}
+
+.comparison-analysis-icon {
+  font-size: 36px;
+
+  animation: comparison-analysis-pulse
+    1s ease-in-out infinite;
+}
+
+.comparison-analysis-status {
+  min-height: 24px;
+
+  margin: 15px 0;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.comparison-analysis-track {
+  height: 7px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #dcebed;
+}
+
+.comparison-analysis-fill {
+  width: 0;
+  height: 100%;
+
+  border-radius: 20px;
+
+  background: #80babb;
+
+  transition: width 0.3s ease;
+}
+
+/* ========================================
+   COMPARISON RESULTS
+======================================== */
+
+.comparison-results {
+  margin-top: 24px;
+  padding: 20px 16px;
+
+  border: 1px solid #e6ced7;
+  border-radius: 16px;
+
+  background: #fffdfb;
+}
+
+.comparison-results-title {
+  margin-bottom: 18px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+.comparison-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  margin-bottom: 22px;
+}
+
+.comparison-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-size: 0.7rem;
+}
+
+.legend-dot {
+  display: block;
+
+  width: 10px;
+  height: 10px;
+
+  border-radius: 50%;
+}
+
+.legend-gold {
+  background: #c5a572;
+}
+
+.legend-blue {
+  background: #8eb5bf;
+}
+
+/* ========================================
+   STATISTIC BARS
+======================================== */
+
+.comparison-stat {
+  margin-bottom: 20px;
+
+  animation: comparison-reveal
+    0.4s ease-out both;
+}
+
+.comparison-stat-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 8px;
+
+  font-size: 0.75rem;
+}
+
+.comparison-stat-label {
+  font-weight: 600;
+  text-align: left;
+}
+
+.comparison-stat-status {
+  flex-shrink: 0;
+
+  color: #98703e;
+
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.comparison-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 6px 0;
+}
+
+.comparison-bar-track {
+  flex: 1;
+
+  height: 9px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #f0e2d0;
+}
+
+.comparison-bar-track--blue {
+  background: #e5edef;
+}
+
+.comparison-bar-fill {
+  width: 0;
+  height: 100%;
+
+  border-radius: 20px;
+
+  animation: comparison-fill
+    0.8s ease-out forwards;
+}
+
+.comparison-bar-fill--gold {
+  background: linear-gradient(
+    90deg,
+    #c5a572,
+    #e3c787
+  );
+}
+
+.comparison-bar-fill--blue {
+  background: linear-gradient(
+    90deg,
+    #8eb5bf,
+    #afd0d6
+  );
+}
+
+.comparison-bar-value {
+  flex-shrink: 0;
+
+  width: 30px;
+
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-align: right;
+}
+
+.champion-value {
+  color: #98703e;
+}
+
+.rival-value {
+  color: #547b86;
+}
+
+/* ========================================
+   WINNER ANNOUNCEMENT
+======================================== */
+
+.comparison-winner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  margin: 24px 0 0;
+  padding: 28px 20px;
+
+  border: 1px solid #d9bf92;
+  border-radius: 18px;
+
+  background: radial-gradient(
+      ellipse at top,
+      #fffdf5,
+      transparent 70%
+    ),
+    linear-gradient(
+      145deg,
+      #fff8e6,
+      #f7e7c7
+    );
+
+  color: #98703e;
+}
+
+.comparison-winner--revealed {
+  animation: comparison-reveal
+    0.65s ease-out;
+}
+
+.comparison-winner-icon {
+  font-size: 60px;
+
+  filter: drop-shadow(
+    0 5px 10px #c5a57250
+  );
+
+  animation: comparison-winner-bounce
+    2s ease-in-out infinite;
+}
+
+.comparison-winner-eyebrow {
+  margin-top: 15px;
+
+  font-size: 0.65rem;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.comparison-winner-name {
+  margin: 12px 0;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.comparison-final-score {
+  color: #b7985e;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 3.5rem;
+  font-weight: 700;
+
+  text-shadow: 0 3px 5px #c5a57225;
+}
+
+.comparison-winner-caption {
+  font-size: 0.75rem;
+  font-style: italic;
+}
+
+.comparison-winner-divider {
+  width: 75%;
+  height: 1px;
+
+  margin: 22px auto;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d9bf92,
+    transparent
+  );
+}
+
+.comparison-verdict {
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.4rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.comparison-winner-question {
+  margin-top: 20px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.comparison-competition-status {
+  margin-top: 15px;
+
+  color: #a58a69;
+
+  font-size: 0.7rem;
+}
+
+/* ========================================
+   GOLDEN CONFETTI
+======================================== */
+
+.comparison-winner-confetti {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+}
+
+.comparison-confetti-piece {
+  position: absolute;
+
+  top: -30px;
+
+  color: #c5a572;
+
+  animation: comparison-confetti-fall
+    2.2s ease-out forwards;
+}
+
+/* ========================================
+   SAVED COMPARISON PROGRESS
+======================================== */
+
+.comparison-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin: 24px 0 10px;
+
+  color: #a17d8e;
+
+  font-size: 0.75rem;
+}
+
+.comparison-counter {
+  color: #854d69;
+}
+
+.comparison-progress-track {
+  height: 7px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #ead7e0;
+}
+
+.comparison-progress-fill {
+  width: 0;
+  height: 100%;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    90deg,
+    #d892b2,
+    #c77b9d
+  );
+
+  transition: width 0.5s ease;
+}
+
+.comparison-total-counter {
+  margin-top: 12px;
+
+  color: #a17d8e;
+
+  font-size: 0.7rem;
+}
+
+/* ========================================
+   FINAL ROMANTIC DEDICATION
+======================================== */
+
+.comparison-final-dedication {
+  margin-top: 28px;
+  padding: 28px 20px;
+
+  border: 1px solid #d9bf92;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf5,
+    #fff3df
+  );
+
+  color: #98703e;
+
+  animation: comparison-reveal
+    0.8s ease-out;
+}
+
+.dedication-icon {
+  margin-bottom: 15px;
+
+  font-size: 44px;
+}
+
+.comparison-final-dedication h3 {
+  margin: 18px 0;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.comparison-final-dedication p {
+  margin: 16px 0;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.comparison-final-dedication strong {
+  display: block;
+
+  margin-top: 22px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+.dedication-heart {
+  margin-top: 20px;
+
+  color: #c5a572;
+  font-size: 36px;
+}
+
+.comparison-final-dedication
+.dedication-signature {
+  color: #a58a69;
+  font-size: 0.9rem;
+}
+
+.comparison-footer {
+  margin: 24px auto 0;
+
+  color: #a17d8e;
+
+  font-size: 0.7rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* ========================================
+   LEGENDARY CHARACTER PROFILE
+======================================== */
+
+.legendary-profile {
+  position: relative;
+
+  margin: 28px 0;
+  padding: 28px 22px;
+
+  border: 1px solid #d9bf92;
+  border-radius: 22px;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf6,
+    #fff3df
+  );
+
+  color: #98703e;
+
+  box-shadow: 0 8px 25px #98744e15;
+
+  text-align: center;
+}
+
+.legendary-profile-crown {
+  margin-bottom: 12px;
+
+  font-size: 46px;
+}
+
+.legendary-profile-title {
+  margin: 16px 0;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 2.5rem;
+  font-weight: 500;
+}
+
+.legendary-profile-portrait {
+  position: relative;
+
+  max-width: 300px;
+
+  margin: 15px auto 25px;
+
+  background: radial-gradient(
+    ellipse,
+    #e9c46b45,
+    transparent 70%
+  );
+}
+
+.legendary-profile-image {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  filter: drop-shadow(
+    0 8px 10px #98744e20
+  );
+
+  animation: comparison-fish-float
+    4s ease-in-out infinite;
+}
+
+.legendary-profile-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.legendary-stat {
+  min-width: 0;
+
+  padding: 14px 12px;
+
+  border: 1px solid #e8d2bb;
+  border-radius: 12px;
+
+  background: #fffdf7;
+
+  text-align: left;
+}
+
+.legendary-stat-heading {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  min-height: 35px;
+
+  color: #854d69;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.legendary-stat-icon {
+  font-size: 20px;
+}
+
+.legendary-stat-rating {
+  margin: 10px 0;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.legendary-stat-track {
+  height: 5px;
+
+  overflow: hidden;
+
+  border-radius: 10px;
+
+  background: #f0e2d0;
+}
+
+.legendary-stat-fill {
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    #c5a572,
+    #e3c787,
+    #c5a572
+  );
+
+  background-size: 200% 100%;
+
+  animation: legendary-shimmer
+    4s linear infinite;
+}
+
+.legendary-stat-description {
+  margin-top: 8px;
+
+  color: #a58a69;
+
+  font-size: 0.65rem;
+  line-height: 1.5;
+}
+
+.legendary-profile-details {
+  margin: 24px 0;
+}
+
+.legendary-profile-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  padding: 13px 0;
+
+  border-bottom: 1px solid #e8d2bb;
+
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.legendary-profile-detail strong {
+  text-align: right;
+}
+
+.legendary-profile-dedication {
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes comparison-fish-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes comparison-twinkle {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.85);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes comparison-analysis-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes comparison-fill {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: var(--bar-width, 100%);
+  }
+}
+
+@keyframes comparison-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes comparison-winner-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes comparison-confetti-fall {
+  0% {
+    opacity: 0;
+    transform: translateY(0) rotate(0deg);
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(450px) rotate(280deg);
+  }
+}
+
+@keyframes legendary-shimmer {
+  from {
+    background-position: 0% 50%;
+  }
+
+  to {
+    background-position: 200% 50%;
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .fish-comparison,
+  .legendary-profile {
+    padding: 24px 14px;
+  }
+
+  .comparison-arena {
+    gap: 10px;
+  }
+
+  .comparison-character {
+    padding: 14px 8px;
+  }
+
+  .comparison-character-label {
+    font-size: 0.5rem;
+    letter-spacing: 0.8px;
+  }
+
+  .comparison-character-name {
+    font-size: 1.1rem;
+  }
+
+  .comparison-specialty {
+    font-size: 0.6rem;
+  }
+
+  .challenger-grid {
+    gap: 6px;
+  }
+
+  .challenger-button {
+    min-height: 85px;
+    padding: 10px 4px;
+  }
+
+  .challenger-button-name {
+    font-size: 0.6rem;
+  }
+
+  .challenger-button-icon {
+    font-size: 23px;
+  }
+
+  .comparison-results {
+    padding: 18px 12px;
+  }
+
+  .comparison-verdict {
+    font-size: 1.2rem;
+  }
+
+  .legendary-stat {
+    padding: 12px 9px;
+  }
+}
+
+@media (max-width: 340px) {
+  .challenger-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .fish-comparison *,
+  .legendary-profile * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .comparison-bar-fill {
+    width: var(--bar-width, 100%);
+  }
+
+  .comparison-confetti-piece {
+    display: none;
+  }
+}

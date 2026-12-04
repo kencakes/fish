@@ -28,6 +28,9 @@ export interface FishState {
 
   currentOutfit: OutfitId | null;
   wornOutfits: OutfitId[];
+
+  fishComparisons: number;
+  comparedFish: string[];
 }
 
 export interface PermanentStat {
