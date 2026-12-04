@@ -1,0 +1,261 @@
+/* ========================================
+   FISH THOUGHT CONTAINER
+======================================== */
+
+.fish-thoughts {
+  position: absolute;
+
+  inset: 0;
+  z-index: 15;
+
+  pointer-events: none;
+}
+
+.fish-thoughts [hidden] {
+  display: none !important;
+}
+
+/* ========================================
+   THOUGHT BUBBLE
+======================================== */
+
+.fish-thought-bubble {
+  position: absolute;
+
+  top: 72px;
+  left: 50%;
+
+  width: max-content;
+  max-width: 76%;
+
+  padding: 12px 20px;
+
+  border: 1px solid #ffffffdd;
+  border-radius: 22px;
+
+  background: #fffaf5f2;
+
+  color: #854d69;
+
+  box-shadow:
+    0 5px 15px #397f9820,
+    inset 0 0 10px #ffffff80;
+
+  text-align: center;
+
+  transform: translateX(-50%);
+}
+
+/* Little thought circles */
+
+.fish-thought-bubble::before,
+.fish-thought-bubble::after {
+  content: "";
+
+  position: absolute;
+
+  border: 1px solid #ffffffdd;
+  border-radius: 50%;
+
+  background: #fffaf5f2;
+}
+
+.fish-thought-bubble::before {
+  bottom: -13px;
+  left: 25%;
+
+  width: 10px;
+  height: 10px;
+}
+
+.fish-thought-bubble::after {
+  bottom: -23px;
+  left: 22%;
+
+  width: 5px;
+  height: 5px;
+}
+
+/* ========================================
+   THOUGHT TEXT
+======================================== */
+
+.fish-thought-eyebrow {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #ad8799;
+
+  font-size: 0.48rem;
+  font-weight: 700;
+
+  letter-spacing: 1.4px;
+}
+
+.fish-thought-text {
+  margin: 0;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.fish-thought-heart {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #c5a572;
+  font-size: 13px;
+}
+
+/* ========================================
+   MANUAL THOUGHT BUTTON
+======================================== */
+
+.fish-thought-button {
+  position: absolute;
+
+  right: 14px;
+  bottom: 65px;
+
+  display: grid;
+  place-items: center;
+
+  width: 40px;
+  height: 40px;
+
+  padding: 0;
+
+  border: 1px solid #ffffffa0;
+  border-radius: 50%;
+
+  background: #ffffff60;
+
+  box-shadow: 0 4px 10px #397f9820;
+
+  font-size: 21px;
+
+  cursor: pointer;
+  pointer-events: auto;
+
+  backdrop-filter: blur(5px);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.fish-thought-button:hover {
+  background: #fffaf5e0;
+
+  transform: scale(1.12);
+}
+
+.fish-thought-button:active {
+  transform: scale(0.9);
+}
+
+.fish-thought-button:focus-visible {
+  outline: 2px solid #854d69;
+  outline-offset: 3px;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+.fish-thought-bubble--visible {
+  animation: fish-thought-appear
+    0.4s ease-out both;
+}
+
+@keyframes fish-thought-appear {
+  from {
+    opacity: 0;
+
+    transform:
+      translateX(-50%)
+      translateY(8px)
+      scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateX(-50%)
+      translateY(0)
+      scale(1);
+  }
+}
+
+/* ========================================
+   NIGHT MODE
+======================================== */
+
+.aquarium--night .fish-thought-bubble,
+.aquarium--night .fish-thought-bubble::before,
+.aquarium--night .fish-thought-bubble::after {
+  background: #e8def5ed;
+
+  border-color: #e8def5;
+}
+
+.aquarium--night .fish-thought-text {
+  color: #665475;
+}
+
+.aquarium--night .fish-thought-eyebrow {
+  color: #9785ab;
+}
+
+.aquarium--night .fish-thought-button {
+  background: #d3c4e540;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .fish-thought-bubble {
+    top: 65px;
+
+    max-width: 80%;
+
+    padding: 9px 14px;
+  }
+
+  .fish-thought-text {
+    font-size: 0.85rem;
+  }
+
+  .fish-thought-eyebrow {
+    font-size: 0.45rem;
+  }
+
+  .fish-thought-button {
+    right: 10px;
+    bottom: 55px;
+
+    width: 34px;
+    height: 34px;
+
+    font-size: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fish-thought-bubble--visible {
+    animation: none;
+  }
+
+  .fish-thought-button {
+    transition: none;
+  }
+}
