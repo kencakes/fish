@@ -598,3 +598,163 @@
     opacity: 1;
   }
 }
+
+/* ========================================
+   LIVING FISH ANIMATION
+======================================== */
+
+.aquarium .fish-container {
+  animation: aquarium-fish-swim
+    16s ease-in-out infinite;
+
+  will-change: transform;
+}
+
+.aquarium .fish-body {
+  animation: aquarium-fish-bob
+    4s ease-in-out infinite;
+
+  will-change: transform;
+}
+
+.aquarium .fish-image {
+  animation: none;
+}
+
+/* ========================================
+   GENTLE SWIMMING
+======================================== */
+
+@keyframes aquarium-fish-swim {
+  0%, 100% {
+    transform:
+      translate(-50%, -50%)
+      translateX(0)
+      rotate(0deg);
+  }
+
+  25% {
+    transform:
+      translate(-50%, -50%)
+      translateX(22px)
+      rotate(2deg);
+  }
+
+  50% {
+    transform:
+      translate(-50%, -50%)
+      translateX(0)
+      rotate(0deg);
+  }
+
+  75% {
+    transform:
+      translate(-50%, -50%)
+      translateX(-22px)
+      rotate(-2deg);
+  }
+}
+
+/* ========================================
+   NATURAL FLOATING
+======================================== */
+
+@keyframes aquarium-fish-bob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ========================================
+   HAPPY PETTING REACTION
+======================================== */
+
+.aquarium .fish-container.fish--petted {
+  animation: aquarium-fish-happy
+    0.8s ease-in-out;
+}
+
+@keyframes aquarium-fish-happy {
+  0%, 100% {
+    transform:
+      translate(-50%, -50%)
+      rotate(0deg);
+  }
+
+  20% {
+    transform:
+      translate(-50%, -50%)
+      rotate(-5deg)
+      scale(1.03);
+  }
+
+  40% {
+    transform:
+      translate(-50%, -50%)
+      rotate(5deg)
+      scale(1.05);
+  }
+
+  60% {
+    transform:
+      translate(-50%, -50%)
+      rotate(-3deg)
+      scale(1.03);
+  }
+
+  80% {
+    transform:
+      translate(-50%, -50%)
+      rotate(3deg);
+  }
+}
+
+/* ========================================
+   SLEEPING FISH
+======================================== */
+
+.aquarium.aquarium--night .fish-container {
+  animation: aquarium-fish-sleep
+    8s ease-in-out infinite;
+}
+
+.aquarium.aquarium--night .fish-body {
+  animation: aquarium-fish-bob
+    9s ease-in-out infinite;
+}
+
+.aquarium.aquarium--night .fish-image {
+  animation: none;
+}
+
+@keyframes aquarium-fish-sleep {
+  0%, 100% {
+    transform:
+      translate(-50%, -50%)
+      translateY(8px)
+      rotate(-3deg);
+  }
+
+  50% {
+    transform:
+      translate(-50%, -50%)
+      translateY(13px)
+      rotate(-1deg);
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .aquarium .fish-container,
+  .aquarium .fish-body,
+  .aquarium .fish-image {
+    animation: none !important;
+  }
+}
