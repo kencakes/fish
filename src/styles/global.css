@@ -1,0 +1,45 @@
+@import url(
+  "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+);
+
+body {
+  background:
+    radial-gradient(
+      ellipse at top left,
+      #f8dce855,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at bottom right,
+      #b9e4da44,
+      transparent 50%
+    ),
+    var(--background);
+
+  background-attachment: fixed;
+
+  color: var(--text);
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+.eyebrow {
+  color: var(--muted);
+
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+
+  text-transform: uppercase;
+  text-align: center;
+}
+
+::selection {
+  color: var(--rosewood);
+  background: var(--blush);
+}

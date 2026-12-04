@@ -1,0 +1,15 @@
+export const compliments = [
+  "The most handsome boy in every ocean.",
+  "A masterpiece with fins.",
+  "Scientists are baffled by his handsomeness.",
+  "The prettiest eyes in the entire sea.",
+  "10/10 boyfriend. 1000/10 fish.",
+  "How did I get so lucky to catch you?",
+  "Warning: dangerously handsome fish detected.",
+  "The cutest creature in the entire universe.",
+  "Breaking news: boyfriend continues to be gorgeous.",
+  "No other fish could ever compare to you.",
+  "You make my heart do little somersaults.",
+  "The ocean's most beautiful treasure.",
+  "Everything about you is my favourite.",
+];

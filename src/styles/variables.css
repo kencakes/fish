@@ -1,0 +1,18 @@
+:root {
+  --pearl: #fff9f3;
+  --blush: #f5d6e3;
+  --seafoam: #b9e4da;
+  --ocean: #569baf;
+  --gold: #c5a572;
+  --rosewood: #854d69;
+
+  --background: #fff3f6;
+  --surface: #fffbfc;
+  --pink-border: #edcedb;
+
+  --text: #69495b;
+  --muted: #a17d8e;
+
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Quicksand", sans-serif;
+}

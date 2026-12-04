@@ -1,25 +1,38 @@
-import logo from './logo.svg';
-import './App.css';
+import { Header } from "./components/layout/Header";
+import { Footer } from "./components/layout/Footer";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+import { Aquarium } from "./components/aquarium/Aquarium";
+
+import { CareActions } from "./components/actions/CareActions";
+
+import { CareStats } from "./components/stats/CareStats";
+import { PermanentStats } from "./components/stats/PermanentStats";
+
+import { Plaque } from "./components/love/Plaque";
+import { LoveNote } from "./components/love/LoveNote";
+import { AffectionCounter } from "./components/love/AffectionCounter";
+
+import { createElement } from "./utils/dom";
+
+import "./App.css";
+
+export function App(): HTMLElement {
+  const app = createElement(
+    "main",
+    "app-container"
   );
-}
 
-export default App;
+  app.append(
+    Header(),
+    Aquarium(),
+    Plaque(),
+    CareStats(),
+    CareActions(),
+    PermanentStats(),
+    LoveNote(),
+    AffectionCounter(),
+    Footer()
+  );
+
+  return app;
+}
