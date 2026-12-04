@@ -149,7 +149,7 @@ export function OceanSearch(): HTMLElement {
 
       radar.classList.remove("ocean-radar--active");
 
-      result.textContent = "0 better fish found";
+      result.textContent = "Zero better fish found";
 
       status.textContent =
         "Search complete. Your boyfriend remains the undisputed number one.";
