@@ -1,3 +1,359 @@
+/* ========================================
+   AQUARIUM
+======================================== */
+
+.aquarium {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  width: 100%;
+  height: clamp(320px, 60vw, 460px);
+
+  border: 6px solid #fffdf6;
+  border-radius: 140px 140px 28px 28px;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      #e2fff0 0%,
+      transparent 55%
+    ),
+    linear-gradient(
+      180deg,
+      #b9eee3,
+      #71bdc8 45%,
+      #397f98 100%
+    );
+
+  box-shadow:
+    0 15px 40px #397f9826,
+    inset 0 0 40px #ffffff40;
+
+  transition: background 1s ease;
+}
+
+/* ========================================
+   SUNLIGHT
+======================================== */
+
+.aquarium-sunlight {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  pointer-events: none;
+
+  background: conic-gradient(
+    from 145deg at 40% -10%,
+    transparent 0deg,
+    #ffffff30 9deg,
+    transparent 18deg,
+    #fff9cb35 27deg,
+    transparent 40deg,
+    #ffffff35 52deg,
+    transparent 65deg
+  );
+
+  animation: sunlight-sway 12s ease-in-out infinite;
+
+  transition: opacity 1s ease;
+}
+
+/* ========================================
+   SANDY SEABED
+======================================== */
+
+.aquarium-sand {
+  position: absolute;
+  z-index: 1;
+
+  bottom: -30px;
+  left: -10%;
+
+  width: 120%;
+  height: 100px;
+
+  border-radius: 50% 50% 0 0;
+
+  background: linear-gradient(
+    #fff0d6,
+    #d8c6a9
+  );
+
+  pointer-events: none;
+
+  transition: filter 1s ease;
+}
+
+/* ========================================
+   UNDERWATER SCENERY
+======================================== */
+
+.aquarium-scenery {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  pointer-events: none;
+
+  transition: filter 1s ease;
+}
+
+.decoration {
+  position: absolute;
+
+  filter: drop-shadow(0 5px 5px #224f5530);
+
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Plants */
+
+.plant {
+  bottom: 20px;
+
+  font-size: clamp(60px, 13vw, 110px);
+
+  transform-origin: bottom center;
+
+  animation: plant-sway 5s ease-in-out infinite;
+}
+
+.plant-left {
+  left: 0;
+}
+
+.plant-right {
+  right: 0;
+
+  animation-delay: -2s;
+}
+
+/* Corals */
+
+.coral {
+  bottom: 15px;
+
+  font-size: clamp(45px, 9vw, 75px);
+}
+
+.coral-left {
+  left: 14%;
+}
+
+.coral-right {
+  right: 12%;
+}
+
+/* Seashell */
+
+.shell {
+  bottom: 12px;
+  left: 30%;
+
+  font-size: 35px;
+
+  transform: rotate(-15deg);
+}
+
+/* Starfish */
+
+.starfish {
+  bottom: 15px;
+  right: 28%;
+
+  font-size: 24px;
+
+  transform: rotate(20deg);
+}
+
+/* Decorative pearl */
+
+.pearl {
+  bottom: 22px;
+  left: 43%;
+
+  width: 13px;
+  height: 13px;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #f5d6e3,
+    #bd91b0
+  );
+
+  box-shadow: 0 0 12px #fff9eb;
+}
+
+/* ========================================
+   BOYFRIEND FISH
+======================================== */
+
+.fish-container {
+  position: absolute;
+  z-index: 4;
+
+  left: 50%;
+  top: 52%;
+
+  width: 73%;
+  max-width: 430px;
+
+  transform: translate(-50%, -50%);
+}
+
+/*
+  The body contains both the fish image
+  and his wardrobe accessories.
+
+  Animating this wrapper ensures that
+  his accessories float together with him.
+*/
+
+.fish-body {
+  position: relative;
+
+  width: 100%;
+
+  container-type: inline-size;
+
+  animation: fish-float 4s ease-in-out infinite;
+
+  transition: filter 1s ease;
+}
+
+.fish-image {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  filter: drop-shadow(0 14px 12px #164c6440);
+
+  cursor: pointer;
+  pointer-events: auto;
+
+  user-select: none;
+  -webkit-user-drag: none;
+
+  transition: filter 1s ease;
+}
+
+/* ========================================
+   WARDROBE ACCESSORIES
+======================================== */
+
+.fish-accessories {
+  position: absolute;
+  inset: 0;
+
+  z-index: 2;
+
+  pointer-events: none;
+  user-select: none;
+}
+
+.fish-accessory {
+  position: absolute;
+
+  display: block;
+
+  line-height: 1;
+
+  filter: drop-shadow(0 3px 4px #00000025);
+
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ========================================
+   HAPPY PETTING ANIMATION
+======================================== */
+
+.fish-container.fish--petted {
+  animation: happy-wiggle 0.8s ease-in-out;
+}
+
+/* ========================================
+   ROMANTIC AQUARIUM MESSAGE
+======================================== */
+
+.aquarium-message {
+  position: absolute;
+  z-index: 8;
+
+  top: 24px;
+  left: 10%;
+
+  width: 80%;
+
+  padding: 10px 12px;
+
+  border-radius: 18px;
+
+  background: #ffffff55;
+
+  backdrop-filter: blur(8px);
+
+  color: #356a78;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.5;
+
+  text-align: center;
+
+  pointer-events: none;
+
+  transition:
+    background 1s ease,
+    color 1s ease;
+}
+
+/* ========================================
+   AMBIENT BUBBLES
+======================================== */
+
+.ambient-bubbles {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ambient-bubble {
+  position: absolute;
+
+  bottom: -40px;
+
+  border: 1px solid #ffffffa0;
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff80,
+    #ffffff10 65%
+  );
+
+  animation: bubble-rise linear infinite;
+
+  pointer-events: none;
+}
+
+/* ========================================
+   INTERACTIVE PARTICLE EFFECTS
+
+   Kiss, pet, wash, feed, cuddle,
+   adore, sleep and compliment.
+======================================== */
+
 .particle-effects {
   position: absolute;
   inset: 0;
@@ -7,19 +363,238 @@
   height: 100%;
 
   overflow: hidden;
+
   pointer-events: none;
 }
 
 .particle {
   position: absolute;
+
   display: block;
 
   opacity: 0;
-  pointer-events: none;
 
   line-height: 1;
+
+  pointer-events: none;
+  user-select: none;
 
   animation: particle-float 2s ease-out forwards;
 
   filter: drop-shadow(0 0 5px #ffffff70);
+}
+
+/* Individual particle appearances */
+
+.particle--hearts {
+  filter: drop-shadow(0 0 8px #ff9ac480);
+}
+
+.particle--kisses {
+  filter: drop-shadow(0 0 8px #ff6d9c70);
+}
+
+.particle--bubbles {
+  filter: drop-shadow(0 0 8px #c5f6ff90);
+}
+
+.particle--sparkles {
+  filter: drop-shadow(0 0 10px #fff7c0);
+}
+
+.particle--pets {
+  filter: drop-shadow(0 0 6px #ffd6ea90);
+}
+
+.particle--food {
+  filter: drop-shadow(0 3px 4px #00000020);
+}
+
+.particle--sleep {
+  filter: drop-shadow(0 0 8px #c6caff90);
+}
+
+.particle--sunshine {
+  filter: drop-shadow(0 0 12px #fff2aa);
+}
+
+/* ========================================
+   NIGHTTIME MODE
+======================================== */
+
+.aquarium-moon {
+  position: absolute;
+  z-index: 2;
+
+  top: 80px;
+  right: 12%;
+
+  font-size: 60px;
+
+  color: #fff3cc;
+
+  text-shadow: 0 0 30px #fff3cc;
+
+  opacity: 0;
+
+  pointer-events: none;
+
+  transition: opacity 1s ease;
+}
+
+.aquarium--night {
+  background:
+    radial-gradient(
+      ellipse at 80% 10%,
+      #5877a4,
+      transparent 50%
+    ),
+    linear-gradient(
+      #20294e,
+      #284a70,
+      #142e49
+    );
+}
+
+.aquarium--night .aquarium-moon {
+  opacity: 1;
+}
+
+.aquarium--night .aquarium-sunlight {
+  opacity: 0;
+}
+
+/*
+  Both the fish and his accessories
+  become slightly darker at night.
+*/
+
+.aquarium--night .fish-body {
+  animation-duration: 7s;
+
+  filter: brightness(0.75);
+}
+
+.aquarium--night .fish-image {
+  filter: drop-shadow(0 0 15px #8da6e440);
+}
+
+.aquarium--night .aquarium-scenery,
+.aquarium--night .aquarium-sand {
+  filter: brightness(0.65);
+}
+
+.aquarium--night .aquarium-message {
+  color: #fff4f6;
+
+  background: #ffffff15;
+}
+
+.aquarium--night .ambient-bubble {
+  border-color: #a4c7ff70;
+}
+
+/* ========================================
+   HANDSOMENESS SCANNER
+======================================== */
+
+.aquarium--scanning::after {
+  content: "";
+
+  position: absolute;
+  z-index: 25;
+
+  left: 0;
+  right: 0;
+  top: 0;
+
+  height: 3px;
+
+  background: #d7fff1;
+
+  box-shadow:
+    0 0 15px 5px #baffee,
+    0 15px 50px #c5ffed80;
+
+  pointer-events: none;
+
+  animation: handsome-scan 1s linear infinite;
+}
+
+/* Additional glow while scanning */
+
+.aquarium--scanning .fish-image {
+  filter:
+    drop-shadow(0 0 12px #baffee90)
+    drop-shadow(0 0 25px #baffee50);
+}
+
+@keyframes handsome-scan {
+  from {
+    top: 0;
+  }
+
+  to {
+    top: 100%;
+  }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 480px) {
+  .aquarium {
+    height: 320px;
+
+    border-width: 4px;
+    border-radius: 95px 95px 22px 22px;
+  }
+
+  .aquarium-message {
+    top: 20px;
+
+    padding: 8px 10px;
+
+    font-size: 0.75rem;
+  }
+
+  .fish-container {
+    width: 80%;
+  }
+
+  .aquarium-moon {
+    top: 70px;
+
+    font-size: 45px;
+  }
+
+  .aquarium-sand {
+    height: 80px;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .aquarium--scanning::after {
+    animation: none;
+
+    top: 50%;
+  }
+
+  .fish-body,
+  .fish-container.fish--petted,
+  .aquarium-sunlight,
+  .ambient-bubble,
+  .plant {
+    animation: none;
+  }
+
+  .particle {
+    animation: none;
+    opacity: 1;
+  }
 }

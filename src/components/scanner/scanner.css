@@ -1,0 +1,132 @@
+.scanner-section {
+  margin: 24px 0;
+  padding: 24px 18px;
+
+  border: 1px solid #cbdfe1;
+  border-radius: 22px;
+
+  background: linear-gradient(
+    145deg,
+    #f0faf8,
+    #f9f4f9
+  );
+
+  color: #487989;
+  text-align: center;
+}
+
+.scanner-title {
+  margin: 10px 0;
+
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.scanner-subtitle {
+  font-size: 0.8rem;
+  color: #7299a2;
+}
+
+.scanner-screen {
+  margin: 20px 0;
+  padding: 20px 16px;
+
+  border: 1px solid #cbdfe1;
+  border-radius: 16px;
+
+  background: #e5f2f2;
+}
+
+.scanner-symbol {
+  font-size: 32px;
+}
+
+.scanner-result {
+  margin: 14px 0;
+
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+}
+
+.scanner-verdict {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.scanner-track {
+  height: 7px;
+  margin: 20px 0;
+
+  border-radius: 20px;
+  background: #d3e4e6;
+
+  overflow: hidden;
+}
+
+.scanner-progress {
+  width: 0;
+  height: 100%;
+
+  border-radius: 20px;
+  background: #80babb;
+
+  transition: width 0.1s linear;
+}
+
+.scanner-metrics {
+  margin-top: 20px;
+}
+
+.scanner-metric {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 10px 0;
+
+  border-bottom: 1px solid #cbdfe1;
+
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.scanner-metric strong {
+  text-align: right;
+}
+
+.scanner-metric:last-child {
+  border-bottom: none;
+}
+
+.scanner-button {
+  width: 100%;
+  padding: 14px;
+
+  border: 1px solid #b9d1d5;
+  border-radius: 14px;
+
+  background: #ffffff;
+  color: #487989;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.scanner-button:hover {
+  background: #dff3ef;
+}
+
+.scanner-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.scanner-counter {
+  margin-top: 15px;
+
+  font-size: 0.75rem;
+  color: #7299a2;
+}

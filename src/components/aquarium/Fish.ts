@@ -1,12 +1,21 @@
 import fishImage from "../../assets/images/fish.png";
 
 import { createElement } from "../../utils/dom";
+
+import { FishAccessories } from "../wardrobe/FishAccessories";
+
 import { subscribeToEffects } from "../../game/effects";
+import { petFish } from "../../game/actions";
 
 export function Fish(): HTMLDivElement {
   const container = createElement(
     "div",
     "fish-container"
+  );
+
+  const body = createElement(
+    "div",
+    "fish-body"
   );
 
   const image = createElement(
@@ -18,7 +27,12 @@ export function Fish(): HTMLDivElement {
   image.alt = "My handsome boyfriend fish";
   image.draggable = false;
 
-  container.append(image);
+  body.append(
+    image,
+    FishAccessories()
+  );
+
+  container.append(body);
 
   let petTimeout: number | undefined;
 
@@ -27,16 +41,19 @@ export function Fish(): HTMLDivElement {
 
     window.clearTimeout(petTimeout);
 
-    image.classList.remove("fish-image--petted");
+    container.classList.remove("fish--petted");
 
-    // Restart the animation on every click.
-    void image.offsetWidth;
+    void container.offsetWidth;
 
-    image.classList.add("fish-image--petted");
+    container.classList.add("fish--petted");
 
     petTimeout = window.setTimeout(() => {
-      image.classList.remove("fish-image--petted");
+      container.classList.remove("fish--petted");
     }, 800);
+  });
+
+  image.addEventListener("click", () => {
+    petFish();
   });
 
   return container;

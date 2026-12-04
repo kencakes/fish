@@ -1,3 +1,5 @@
+import type { OutfitId } from "./outfit";
+
 export interface FishState {
   cleanliness: number;
   fullness: number;
@@ -6,10 +8,20 @@ export interface FishState {
   cuddles: number;
   pats: number;
 
+  washes: number;
+  feedings: number;
+  bedtimes: number;
+  compliments: number;
+  adorations: number;
+  scans: number;
+
   isSleeping: boolean;
 
   currentMessage: string;
   currentLoveNote: string;
+
+  currentOutfit: OutfitId | null;
+  wornOutfits: OutfitId[];
 }
 
 export interface PermanentStat {

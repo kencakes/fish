@@ -12,6 +12,13 @@ import { Plaque } from "./components/love/Plaque";
 import { LoveNote } from "./components/love/LoveNote";
 import { AffectionCounter } from "./components/love/AffectionCounter";
 
+import { HandsomenessScanner } from "./components/scanner/HandsomenessScanner";
+
+import { Wardrobe } from "./components/wardrobe/Wardrobe";
+
+import { Achievements } from "./components/achievements/Achievements";
+import { AchievementToast } from "./components/achievements/AchievementToast";
+
 import { createElement } from "./utils/dom";
 
 import "./App.css";
@@ -24,14 +31,30 @@ export function App(): HTMLElement {
 
   app.append(
     Header(),
+
     Aquarium(),
+
     Plaque(),
+
     CareStats(),
+
     CareActions(),
-    PermanentStats(),
-    LoveNote(),
+
     AffectionCounter(),
-    Footer()
+
+    HandsomenessScanner(),
+
+    Wardrobe(),
+
+    PermanentStats(),
+
+    Achievements(),
+
+    LoveNote(),
+
+    Footer(),
+
+    AchievementToast()
   );
 
   return app;

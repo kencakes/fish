@@ -21,8 +21,11 @@ export function kissFish(): void {
 }
 
 export function washFish(): void {
+  const state = getState();
+
   updateState({
     cleanliness: 100,
+    washes: state.washes + 1,
     currentMessage: randomItem(actionMessages.wash),
   });
 
@@ -38,6 +41,7 @@ export function feedFish(): void {
 
   updateState({
     fullness: Math.min(100, state.fullness + 15),
+    feedings: state.feedings + 1,
     currentMessage: randomItem(actionMessages.feed),
   });
 
@@ -56,7 +60,10 @@ export function cuddleFish(): void {
 }
 
 export function adoreFish(): void {
+  const state = getState();
+
   updateState({
+    adorations: state.adorations + 1,
     currentLoveNote: randomItem(loveNotes),
     currentMessage: randomItem(actionMessages.adore),
   });
@@ -65,10 +72,15 @@ export function adoreFish(): void {
 }
 
 export function toggleSleep(): void {
-  const isSleeping = !getState().isSleeping;
+  const state = getState();
+
+  const isSleeping = !state.isSleeping;
 
   updateState({
     isSleeping,
+
+    bedtimes: state.bedtimes + (isSleeping ? 1 : 0),
+
     currentMessage: isSleeping
       ? "Sweet dreams, my beautiful boy."
       : "Good morning, my sunshine!",
@@ -89,7 +101,10 @@ export function petFish(): void {
 }
 
 export function complimentFish(): void {
+  const state = getState();
+
   updateState({
+    compliments: state.compliments + 1,
     currentMessage: randomItem(compliments),
   });
 
