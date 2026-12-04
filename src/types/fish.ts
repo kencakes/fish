@@ -31,3 +31,8 @@ export interface PermanentStat {
   label: string;
   value: string;
 }
+
+export interface PermanentStatCategory {
+  title: string;
+  stats: PermanentStat[];
+}

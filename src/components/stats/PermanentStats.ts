@@ -31,44 +31,107 @@ export function PermanentStats(): HTMLElement {
     createElement(
       "p",
       "certificate-subtitle",
-      "Permanent fish statistics"
+      "Permanent, unconditional and non-negotiable."
     )
   );
 
-  const statsList = createElement(
-    "dl",
-    "permanent-stats-list"
-  );
-
-  permanentStats.forEach((stat) => {
-    const row = createElement(
+  permanentStats.forEach((category) => {
+    const group = createElement(
       "div",
-      "permanent-stat"
+      "permanent-stat-category"
     );
 
-    const label = createElement(
-      "dt",
-      "permanent-stat-label",
-      `${stat.icon} ${stat.label}`
+    const heading = createElement(
+      "h3",
+      "permanent-stat-category-title",
+      category.title
     );
 
-    const value = createElement(
-      "dd",
-      "permanent-stat-value",
-      stat.value
+    const statsList = createElement(
+      "dl",
+      "permanent-stats-list"
     );
 
-    row.append(label, value);
-    statsList.append(row);
+    category.stats.forEach((stat) => {
+      const row = createElement(
+        "div",
+        "permanent-stat"
+      );
+
+      const label = createElement(
+        "dt",
+        "permanent-stat-label"
+      );
+
+      const icon = createElement(
+        "span",
+        "permanent-stat-icon",
+        stat.icon
+      );
+
+      icon.setAttribute("aria-hidden", "true");
+
+      const text = createElement(
+        "span",
+        "permanent-stat-text",
+        stat.label
+      );
+
+      const value = createElement(
+        "dd",
+        "permanent-stat-value",
+        stat.value
+      );
+
+      label.append(icon, text);
+
+      row.append(label, value);
+
+      statsList.append(row);
+    });
+
+    group.append(
+      heading,
+      statsList
+    );
+
+    section.append(group);
   });
 
+  // Final romantic verdict.
+
+  const verdict = createElement(
+    "div",
+    "permanent-stat-verdict"
+  );
+
+  verdict.append(
+    createElement(
+      "div",
+      "permanent-stat-verdict-icon",
+      "♡"
+    ),
+
+    createElement(
+      "h3",
+      "permanent-stat-verdict-title",
+      "Final verdict: Incomparable"
+    ),
+
+    createElement(
+      "p",
+      "permanent-stat-verdict-message",
+      "You never have to compete for your place in my heart. There was never another fish I wanted more than you."
+    )
+  );
+
   section.append(
-    statsList,
+    verdict,
 
     createElement(
       "p",
       "certificate-footer",
-      "These statistics are permanent and non-negotiable."
+      "These statistics cannot decrease, expire or be revoked. ♡"
     )
   );
 

@@ -1,51 +1,235 @@
-.care-stats {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+/* ========================================
+   PERMANENT STAT CATEGORIES
+======================================== */
 
-  padding: 20px;
-  margin: 18px 0;
-
-  background: var(--surface);
-  border: 1px solid var(--pink-border);
-  border-radius: 18px;
+.permanent-stat-category {
+  margin: 28px 0;
 }
 
-.stat-bar-heading {
+.permanent-stat-category-title {
+  margin-bottom: 10px;
+  padding: 12px 10px;
+
+  border: 1px solid #e6d3b6;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #f8eedc,
+    #f2e3ca
+  );
+
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 600;
+
+  color: #967448;
+  text-align: center;
+}
+
+/* ========================================
+   PERMANENT STAT ROWS
+======================================== */
+
+.permanent-stats-list {
+  margin: 0;
+  padding: 0;
+}
+
+.permanent-stat {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 5px;
+  gap: 16px;
 
-  margin-bottom: 9px;
-  font-size: 0.8rem;
+  min-height: 48px;
+  padding: 13px 0;
+
+  border-bottom: 1px solid #ecdfe0;
+
+  font-size: 0.85rem;
+  text-align: left;
+
+  transition: background 0.2s ease;
 }
 
-.stat-bar-track {
-  height: 8px;
-
-  overflow: hidden;
-  border-radius: 20px;
-
-  background: #f0e2e7;
+.permanent-stat:hover {
+  background: #f5d6e320;
 }
 
-.stat-bar-fill {
-  height: 100%;
-  border-radius: 20px;
-
-  transition: width 0.5s ease;
+.permanent-stat:last-child {
+  border-bottom: none;
 }
 
-/* Permanent statistics certificate */
+.permanent-stat-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  flex: 1;
+  min-width: 0;
+
+  color: var(--text);
+}
+
+.permanent-stat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 26px;
+
+  font-size: 19px;
+}
+
+.permanent-stat-text {
+  line-height: 1.5;
+}
+
+.permanent-stat-value {
+  flex-shrink: 0;
+
+  max-width: 48%;
+  margin: 0;
+
+  color: var(--rosewood);
+
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: right;
+
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   FINAL ROMANTIC VERDICT
+======================================== */
+
+.permanent-stat-verdict {
+  margin: 30px 0 20px;
+  padding: 24px 18px;
+
+  border: 1px solid #dfc7a6;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    145deg,
+    #fffaf0,
+    #f7e8ce
+  );
+
+  text-align: center;
+
+  box-shadow: 0 5px 15px #98744e0a;
+}
+
+.permanent-stat-verdict-icon {
+  margin-bottom: 10px;
+
+  color: #c5a572;
+  font-size: 38px;
+
+  animation: permanent-heartbeat
+    3s ease-in-out infinite;
+}
+
+.permanent-stat-verdict-title {
+  margin-bottom: 12px;
+
+  color: #98703e;
+
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.permanent-stat-verdict-message {
+  max-width: 420px;
+  margin: 0 auto;
+
+  color: var(--rosewood);
+
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ========================================
+   HEARTBEAT ANIMATION
+======================================== */
+
+@keyframes permanent-heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  15% {
+    transform: scale(1.15);
+  }
+
+  30% {
+    transform: scale(1);
+  }
+
+  45% {
+    transform: scale(1.1);
+  }
+
+  60% {
+    transform: scale(1);
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .permanent-stat-category-title {
+    font-size: 1.2rem;
+  }
+
+  .permanent-stat {
+    gap: 10px;
+    font-size: 0.75rem;
+  }
+
+  .permanent-stat-label {
+    gap: 6px;
+  }
+
+  .permanent-stat-icon {
+    width: 22px;
+    font-size: 16px;
+  }
+
+  .permanent-stat-verdict-title {
+    font-size: 1.4rem;
+  }
+
+  .permanent-stat-verdict-message {
+    font-size: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .permanent-stat-verdict-icon {
+    animation: none;
+  }
+}
 
 .permanent-stats {
-  padding: 30px 24px;
+  position: relative;
+
   margin: 28px 0;
+  padding: 32px 26px;
 
   border: 1px solid #ddc7a6;
-  border-radius: 20px;
+  border-radius: 22px;
 
   background: linear-gradient(
     145deg,
@@ -53,62 +237,71 @@
     #fff6ea
   );
 
+  box-shadow:
+    0 8px 30px #98744e12,
+    inset 0 0 20px #ffffff50;
+
   text-align: center;
-
-  box-shadow: 0 6px 25px #98744e0a;
 }
 
-.certificate-crown {
-  font-size: 38px;
+.permanent-stats .certificate-crown {
+  margin-bottom: 12px;
+
+  font-size: 46px;
   color: var(--gold);
+
+  text-align: center;
 }
 
-.certificate-title {
-  margin: 12px 0 6px;
+.permanent-stats .certificate-title {
+  margin: 14px 0 8px;
 
   font-family: var(--font-heading);
-  font-size: 2rem;
+  font-size: clamp(2rem, 5vw, 2.6rem);
   font-weight: 500;
+  line-height: 1.2;
+
+  color: var(--rosewood);
+  text-align: center;
 }
 
-.certificate-subtitle {
-  margin-bottom: 24px;
+.permanent-stats .certificate-subtitle {
+  margin-bottom: 28px;
 
   font-size: 0.85rem;
   font-style: italic;
   color: var(--muted);
+
+  text-align: center;
 }
 
-.permanent-stat {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-
-  padding: 13px 0;
-
-  border-bottom: 1px solid #ecdfe0;
-
-  font-size: 0.9rem;
-  text-align: left;
-}
-
-.permanent-stat:last-child {
-  border-bottom: 0;
-}
-
-.permanent-stat-value {
-  margin: 0;
-
-  font-weight: 700;
-  color: var(--rosewood);
-  text-align: right;
-}
-
-.certificate-footer {
+.permanent-stats .certificate-footer {
   margin-top: 20px;
 
   font-size: 0.75rem;
   font-style: italic;
+  line-height: 1.6;
+
   color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .permanent-stats {
+    padding: 24px 16px;
+  }
+}
+
+/* ========================================
+   PERMANENT STAT CATEGORY, OPTIONAL STYLING
+======================================== */
+
+.permanent-stat-category {
+  margin: 24px 0;
+  padding: 14px;
+
+  border: 1px solid #ebdcc3;
+  border-radius: 14px;
+
+  background: #ffffff65;
 }
