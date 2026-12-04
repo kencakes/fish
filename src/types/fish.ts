@@ -15,6 +15,10 @@ export interface FishState {
   adorations: number;
   scans: number;
 
+  discoveredReasons: number[];
+  currentReason: number | null;
+  reasonsRevealed: number;
+
   oceanSearches: number;
 
   isSleeping: boolean;

@@ -24,6 +24,8 @@ import { createElement } from "./utils/dom";
 import { OceanSearch } from "./components/ranking/OceanSearch";
 import { HandsomenessCertificate } from "./components/love/HandsomenessCertificate";
 
+import { ReasonsILoveYou } from "./components/love/ReasonsILoveYou";
+
 import "./App.css";
 
 export function App(): HTMLElement {
@@ -54,6 +56,8 @@ export function App(): HTMLElement {
   PermanentStats(),
 
   HandsomenessCertificate(),
+
+  ReasonsILoveYou(),
 
   Achievements(),
 

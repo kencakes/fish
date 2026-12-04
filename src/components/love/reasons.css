@@ -1,0 +1,501 @@
+/* ========================================
+   REASONS SECTION
+======================================== */
+
+.love-reasons {
+  position: relative;
+
+  margin: 28px 0;
+  padding: 28px 22px;
+
+  border: 1px solid var(--pink-border);
+  border-radius: 22px;
+
+  background: linear-gradient(
+    145deg,
+    #fffafb,
+    #ffedf4
+  );
+
+  color: var(--rosewood);
+
+  box-shadow: 0 8px 25px #aa648012;
+
+  text-align: center;
+}
+
+.reasons-title {
+  max-width: 440px;
+
+  margin: 14px auto 10px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.reasons-subtitle {
+  color: var(--muted);
+
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* ========================================
+   MAGICAL SEASHELL
+======================================== */
+
+.reason-shell {
+  display: block;
+
+  width: 100%;
+  max-width: 190px;
+
+  margin: 14px auto 0;
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  animation: reason-shell-float
+    4s ease-in-out infinite;
+}
+
+.reason-shell svg {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  overflow: visible;
+
+  filter: drop-shadow(0 8px 12px #b8799a20);
+
+  transition: transform 0.25s ease;
+}
+
+.reason-shell:hover svg {
+  transform: scale(1.07);
+}
+
+.reason-shell:active svg {
+  transform: scale(0.94);
+}
+
+.reason-shell-hint {
+  margin-bottom: 15px;
+
+  color: var(--muted);
+
+  font-size: 0.7rem;
+  font-style: italic;
+}
+
+.reason-pearl {
+  transform-box: fill-box;
+  transform-origin: center;
+
+  animation: pearl-glow
+    3s ease-in-out infinite;
+}
+
+.reason-sparkles {
+  animation: reason-twinkle
+    2.5s ease-in-out infinite;
+}
+
+.reason-shell--opening {
+  animation: reason-shell-open
+    0.8s ease-in-out;
+}
+
+/* ========================================
+   ROMANTIC MESSAGE CARD
+======================================== */
+
+.reason-message-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 150px;
+
+  margin: 15px 0 18px;
+  padding: 22px 18px;
+
+  border: 1px solid #e5cbaa;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf9,
+    #fff8f0
+  );
+
+  box-shadow:
+    0 4px 15px #98744e0a,
+    inset 0 0 20px #ffffff60;
+}
+
+.reason-number {
+  color: #ad9678;
+
+  font-size: 0.65rem;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.reason-message {
+  max-width: 440px;
+
+  margin: 0;
+
+  color: var(--rosewood);
+
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.reason-message-heart {
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.reason-message-card--revealed {
+  animation: reason-message-reveal
+    0.6s ease-out;
+}
+
+/* ========================================
+   REVEAL BUTTON
+======================================== */
+
+.reason-reveal-button {
+  display: block;
+
+  width: 100%;
+  padding: 14px 18px;
+
+  border: 1px solid #dda7bf;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #f5d6e3,
+    #f9e3ed
+  );
+
+  color: var(--rosewood);
+
+  font-size: 0.85rem;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.reason-reveal-button:hover {
+  background: #f3cbdd;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 15px #aa648020;
+}
+
+.reason-reveal-button:active {
+  transform: scale(0.98);
+}
+
+/* ========================================
+   TREASURES DISCOVERED
+======================================== */
+
+.reasons-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  margin: 22px 0 10px;
+
+  color: var(--muted);
+
+  font-size: 0.75rem;
+}
+
+.reasons-counter {
+  color: var(--rosewood);
+}
+
+.reasons-progress-track {
+  height: 7px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #eedce4;
+}
+
+.reasons-progress-fill {
+  width: 0;
+  height: 100%;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    90deg,
+    #e8adc6,
+    #d892b2
+  );
+
+  transition: width 0.5s ease;
+}
+
+/* ========================================
+   VIEW COLLECTION BUTTON
+======================================== */
+
+.reason-collection-button {
+  width: 100%;
+
+  margin-top: 20px;
+  padding: 12px 18px;
+
+  border: 1px solid var(--pink-border);
+  border-radius: 14px;
+
+  background: #ffffff60;
+
+  color: var(--rosewood);
+
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.reason-collection-button:hover {
+  background: #ffe4ef;
+}
+
+/* ========================================
+   COLLECTED REASONS
+======================================== */
+
+.reason-collection {
+  display: grid;
+  gap: 10px;
+
+  max-height: 380px;
+
+  margin-top: 20px;
+  padding: 4px 6px 4px 0;
+
+  overflow-y: auto;
+
+  scrollbar-width: thin;
+  scrollbar-color: #d892b2 #f9e7ef;
+
+  text-align: left;
+}
+
+.reason-collection[hidden],
+.reasons-completed[hidden] {
+  display: none;
+}
+
+.collected-reason {
+  padding: 16px;
+
+  border: 1px solid var(--pink-border);
+  border-radius: 12px;
+
+  background: #fffafb;
+
+  animation: reason-message-reveal
+    0.35s ease-out;
+}
+
+.collected-reason-number {
+  margin-bottom: 8px;
+
+  color: var(--muted);
+
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.collected-reason-message {
+  color: var(--rosewood);
+
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.reason-empty-collection {
+  padding: 15px;
+
+  color: var(--muted);
+
+  font-size: 0.8rem;
+  font-style: italic;
+  text-align: center;
+}
+
+/* ========================================
+   COMPLETION MESSAGE
+======================================== */
+
+.reasons-completed {
+  margin-top: 20px;
+  padding: 14px;
+
+  border: 1px solid #dfc49a;
+  border-radius: 12px;
+
+  background: #fff6df;
+
+  color: #98703e;
+
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.reasons-footer {
+  margin-top: 20px;
+
+  color: var(--muted);
+
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes reason-shell-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes pearl-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 3px #ffffff60);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 12px #ffffff);
+  }
+}
+
+@keyframes reason-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes reason-shell-open {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  30% {
+    transform: scale(0.92) rotate(-4deg);
+  }
+
+  60% {
+    transform: scale(1.1) rotate(3deg);
+  }
+}
+
+@keyframes reason-message-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .love-reasons {
+    padding: 24px 16px;
+  }
+
+  .reason-shell {
+    max-width: 160px;
+  }
+
+  .reason-message {
+    font-size: 1.3rem;
+  }
+
+  .reason-message-card {
+    padding: 20px 14px;
+  }
+
+  .collected-reason-message {
+    font-size: 1.05rem;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .reason-shell,
+  .reason-shell--opening,
+  .reason-pearl,
+  .reason-sparkles,
+  .reason-message-card--revealed,
+  .collected-reason {
+    animation: none;
+  }
+}

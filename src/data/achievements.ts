@@ -1,5 +1,6 @@
 import type { Achievement } from "../types/achievement";
 import type { FishState } from "../types/fish";
+import { reasonsILoveYou } from "./reasonsILoveYou";
 
 export function getTotalAffection(
   state: Readonly<FishState>
@@ -248,5 +249,52 @@ export const achievements: Achievement[] = [
 
   getProgress: (state) =>
     state.oceanSearches,
+},
+{
+  id: "little-treasure",
+  icon: "🐚",
+  name: "A little treasure",
+
+  description:
+    "Discover your first reason why you're loved.",
+
+  category: "Affection",
+
+  target: 1,
+
+  getProgress: (state) =>
+    state.discoveredReasons.length,
+},
+
+{
+  id: "treasure-collector",
+  icon: "💎",
+  name: "Treasures of my heart",
+
+  description:
+    "Discover 25 different reasons why you're loved.",
+
+  category: "Affection",
+
+  target: 25,
+
+  getProgress: (state) =>
+    state.discoveredReasons.length,
+},
+
+{
+  id: "always-you",
+  icon: "💌",
+  name: "Always you",
+
+  description:
+    "Discover every reason why you're my favourite fish.",
+
+  category: "Affection",
+
+  target: reasonsILoveYou.length,
+
+  getProgress: (state) =>
+    state.discoveredReasons.length,
 },
 ];

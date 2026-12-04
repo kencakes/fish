@@ -19,6 +19,10 @@ const initialState: FishState = {
   adorations: 0,
   scans: 0,
 
+  discoveredReasons: [],
+  currentReason: null,
+  reasonsRevealed: 0,
+
   isSleeping: false,
 
   currentMessage:
@@ -45,6 +49,7 @@ export function getState(): Readonly<FishState> {
   return {
     ...state,
     wornOutfits: [...state.wornOutfits],
+    discoveredReasons: [...state.discoveredReasons],
   };
 }
 
