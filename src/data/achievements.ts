@@ -218,4 +218,35 @@ export const achievements: Achievement[] = [
     target: 10000,
     getProgress: getTotalAffection,
   },
+  {
+  id: "no-fish-comes-close",
+  icon: "🌊",
+  name: "No fish comes close",
+
+  description:
+    "Complete your first ocean search.",
+
+  category: "Beauty and fashion",
+
+  target: 1,
+
+  getProgress: (state) =>
+    state.oceanSearches,
+},
+
+{
+  id: "searched-the-whole-world",
+  icon: "🌍",
+  name: "Searched the whole world",
+
+  description:
+    "Complete 10 ocean searches.",
+
+  category: "Beauty and fashion",
+
+  target: 10,
+
+  getProgress: (state) =>
+    state.oceanSearches,
+},
 ];

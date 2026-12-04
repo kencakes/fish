@@ -1,0 +1,335 @@
+/* ========================================
+   OCEAN SEARCH SECTION
+======================================== */
+
+.ocean-search {
+  margin: 24px 0;
+  padding: 26px 20px;
+
+  border: 1px solid #cbdfe1;
+  border-radius: 22px;
+
+  background: linear-gradient(
+    145deg,
+    #edf9f7,
+    #f1f5fb
+  );
+
+  color: #487989;
+  text-align: center;
+}
+
+.ocean-search-title {
+  margin: 12px 0;
+
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.ocean-search-subtitle {
+  font-size: 0.8rem;
+  color: #7299a2;
+}
+
+/* ========================================
+   RADAR
+======================================== */
+
+.ocean-radar {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  width: 210px;
+  max-width: 100%;
+  aspect-ratio: 1;
+
+  margin: 25px auto;
+
+  border: 2px solid #87bdba;
+  border-radius: 50%;
+
+  background:
+    repeating-radial-gradient(
+      circle,
+      #497a7c 0 1px,
+      transparent 1px 32px
+    ),
+    linear-gradient(
+      #123f4a,
+      #1e535b
+    );
+
+  box-shadow:
+    0 0 25px #83bdbb40,
+    inset 0 0 30px #173a4b;
+}
+
+/* Radar grid */
+
+.ocean-radar::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      transparent 49.6%,
+      #72a5a455 50%,
+      transparent 50.4%
+    ),
+    linear-gradient(
+      90deg,
+      transparent 49.6%,
+      #72a5a455 50%,
+      transparent 50.4%
+    );
+
+  pointer-events: none;
+}
+
+/* Rotating radar beam */
+
+.ocean-radar::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  background: conic-gradient(
+    transparent 65%,
+    #8dffcc90
+  );
+
+  opacity: 0;
+
+  pointer-events: none;
+}
+
+.ocean-radar--active::after {
+  opacity: 1;
+
+  animation: ocean-radar-sweep
+    1.4s linear infinite;
+}
+
+/* ========================================
+   RADAR FISH
+======================================== */
+
+.radar-fish {
+  position: absolute;
+  z-index: 1;
+
+  font-size: 18px;
+  opacity: 0.6;
+}
+
+.radar-fish-1 {
+  top: 24%;
+  left: 25%;
+}
+
+.radar-fish-2 {
+  top: 20%;
+  left: 65%;
+}
+
+.radar-fish-3 {
+  top: 65%;
+  left: 75%;
+}
+
+.radar-fish-4 {
+  top: 68%;
+  left: 18%;
+}
+
+.radar-fish-5 {
+  top: 80%;
+  left: 48%;
+}
+
+/* Your boyfriend at the centre */
+
+.radar-heart {
+  position: absolute;
+  z-index: 3;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  color: #c0ffe0;
+  font-size: 38px;
+
+  text-shadow: 0 0 15px #8fffd0;
+}
+
+/* ========================================
+   SEARCH RESULTS
+======================================== */
+
+.ocean-search-screen {
+  margin: 20px 0;
+  padding: 20px 16px;
+
+  border: 1px solid #cbdfe1;
+  border-radius: 16px;
+
+  background: #e5f2f2;
+}
+
+.ocean-search-result {
+  margin-bottom: 12px;
+
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.ocean-search-status {
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.ocean-search-track {
+  height: 7px;
+  margin: 18px 0;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+  background: #d3e4e6;
+}
+
+.ocean-search-progress {
+  width: 0;
+  height: 100%;
+
+  border-radius: 20px;
+  background: #80babb;
+
+  transition: width 0.4s ease;
+}
+
+/* ========================================
+   SEARCH LOG
+======================================== */
+
+.ocean-search-log {
+  text-align: left;
+}
+
+.ocean-search-entry {
+  padding: 8px 0;
+
+  border-bottom: 1px solid #cbdfe1;
+
+  color: #638a91;
+
+  font-size: 0.75rem;
+  line-height: 1.5;
+
+  animation: ocean-entry-appear
+    0.3s ease-out;
+}
+
+.ocean-search-entry:last-child {
+  border-bottom: none;
+}
+
+/* ========================================
+   ROMANTIC VERDICT
+======================================== */
+
+.ocean-search-verdict {
+  margin-top: 20px;
+  padding: 18px 10px 5px;
+
+  border-top: 1px solid #cbdfe1;
+
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.6;
+
+  color: #487989;
+
+  animation: ocean-entry-appear
+    0.5s ease-out;
+}
+
+/* ========================================
+   BUTTON AND COUNTER
+======================================== */
+
+.ocean-search-button {
+  width: 100%;
+  padding: 14px;
+
+  border: 1px solid #b9d1d5;
+  border-radius: 14px;
+
+  background: #ffffff;
+  color: #487989;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.ocean-search-button:hover {
+  background: #dff3ef;
+}
+
+.ocean-search-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.ocean-search-counter {
+  margin-top: 15px;
+
+  font-size: 0.75rem;
+  color: #7299a2;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes ocean-radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ocean-entry-appear {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ocean-radar--active::after,
+  .ocean-search-entry,
+  .ocean-search-verdict {
+    animation: none;
+  }
+}

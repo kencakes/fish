@@ -21,6 +21,8 @@ import { AchievementToast } from "./components/achievements/AchievementToast";
 
 import { createElement } from "./utils/dom";
 
+import { OceanSearch } from "./components/ranking/OceanSearch";
+
 import "./App.css";
 
 export function App(): HTMLElement {
@@ -30,32 +32,34 @@ export function App(): HTMLElement {
   );
 
   app.append(
-    Header(),
+  Header(),
 
-    Aquarium(),
+  Aquarium(),
 
-    Plaque(),
+  Plaque(),
 
-    CareStats(),
+  CareStats(),
 
-    CareActions(),
+  CareActions(),
 
-    AffectionCounter(),
+  AffectionCounter(),
 
-    HandsomenessScanner(),
+  HandsomenessScanner(),
 
-    Wardrobe(),
+  OceanSearch(),
 
-    PermanentStats(),
+  Wardrobe(),
 
-    Achievements(),
+  PermanentStats(),
 
-    LoveNote(),
+  Achievements(),
 
-    Footer(),
+  LoveNote(),
 
-    AchievementToast()
-  );
+  Footer(),
+
+  AchievementToast()
+);
 
   return app;
 }

@@ -15,6 +15,7 @@ const initialState: FishState = {
   feedings: 0,
   bedtimes: 0,
   compliments: 0,
+  oceanSearches: 0,
   adorations: 0,
   scans: 0,
 

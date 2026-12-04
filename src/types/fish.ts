@@ -15,6 +15,8 @@ export interface FishState {
   adorations: number;
   scans: number;
 
+  oceanSearches: number;
+
   isSleeping: boolean;
 
   currentMessage: string;
