@@ -22,6 +22,7 @@ import { AchievementToast } from "./components/achievements/AchievementToast";
 import { createElement } from "./utils/dom";
 
 import { OceanSearch } from "./components/ranking/OceanSearch";
+import { HandsomenessCertificate } from "./components/love/HandsomenessCertificate";
 
 import "./App.css";
 
@@ -51,6 +52,8 @@ export function App(): HTMLElement {
   Wardrobe(),
 
   PermanentStats(),
+
+  HandsomenessCertificate(),
 
   Achievements(),
 
