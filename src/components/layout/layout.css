@@ -1,0 +1,50 @@
+.page-header {
+  padding: 30px 10px 24px;
+  text-align: center;
+}
+
+.page-title {
+  margin: 15px 0 10px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 7vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1.05;
+
+  color: var(--rosewood);
+}
+
+.page-subtitle {
+  max-width: 400px;
+  margin: 0 auto;
+
+  font-size: 0.9rem;
+  line-height: 1.7;
+
+  color: var(--muted);
+}
+
+.page-footer {
+  padding: 24px 10px 15px;
+  text-align: center;
+}
+
+.footer-heart {
+  color: var(--rosewood);
+  font-size: 28px;
+}
+
+.footer-message {
+  margin: 9px 0;
+
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-style: italic;
+
+  color: var(--rosewood);
+}
+
+.footer-caption {
+  font-size: 0.75rem;
+  color: var(--muted);
+}

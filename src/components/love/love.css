@@ -1,0 +1,102 @@
+/* Engraved dedication plaque */
+
+.dedication-plaque {
+  position: relative;
+
+  padding: 28px 24px;
+  margin: 22px 4px;
+
+  background: linear-gradient(
+    135deg,
+    #fffaf0,
+    #f1e0c3,
+    #fff5e3
+  );
+
+  border: 4px double #c5a572;
+  border-radius: 12px;
+
+  color: #8b6a43;
+  text-align: center;
+
+  box-shadow:
+    0 5px 15px #9a744b18,
+    inset 0 0 12px #ffffff70;
+}
+
+.plaque-heart {
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-size: 32px;
+  color: #b48b57;
+}
+
+.plaque-heading {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.plaque-message {
+  margin: 17px 0;
+
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  line-height: 1.5;
+}
+
+.plaque-signature {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+/* Rotating love letters */
+
+.love-note {
+  padding: 25px 22px;
+  margin: 22px 0;
+
+  border: 1px dashed #dba3b9;
+  border-radius: 18px;
+
+  background: #ffedf3;
+  text-align: center;
+}
+
+.love-note-message {
+  margin-top: 15px;
+
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-style: italic;
+  line-height: 1.6;
+
+  color: var(--rosewood);
+}
+
+/* Counters */
+
+.affection-counter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin: 20px 0;
+}
+
+.affection-item {
+  padding: 9px 14px;
+
+  background: var(--surface);
+  border: 1px solid var(--pink-border);
+  border-radius: 30px;
+
+  color: var(--muted);
+  font-size: 0.78rem;
+}

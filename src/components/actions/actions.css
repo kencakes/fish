@@ -1,0 +1,66 @@
+.care-actions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+
+  margin: 20px 0;
+}
+
+.action-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 95px;
+  padding: 14px 5px;
+
+  border: 1px solid var(--pink-border);
+  border-radius: 18px;
+
+  background: var(--surface);
+  color: var(--rosewood);
+
+  box-shadow: 0 4px 10px #aa64800a;
+
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.action-button:hover {
+  transform: translateY(-4px);
+
+  background: #ffe4ed;
+  box-shadow: 0 8px 18px #aa64801a;
+}
+
+.action-button:active {
+  transform: scale(0.94);
+}
+
+.action-icon {
+  font-size: 28px;
+}
+
+.action-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+@media (max-width: 420px) {
+  .care-actions {
+    gap: 7px;
+  }
+
+  .action-label {
+    font-size: 0.68rem;
+  }
+
+  .action-button {
+    min-height: 80px;
+  }
+}
