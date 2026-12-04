@@ -1,0 +1,914 @@
+/* ========================================
+   MAIN SECTION
+======================================== */
+
+.through-my-eyes {
+  position: relative;
+
+  margin: 28px 0;
+  padding: 32px 22px;
+
+  border: 1px solid #dfbfd0;
+  border-radius: 22px;
+
+  background:
+    radial-gradient(
+      ellipse at top,
+      #ffffff80,
+      transparent 60%
+    ),
+    linear-gradient(
+      145deg,
+      #fffafb,
+      #fff0f6
+    );
+
+  color: #854d69;
+
+  box-shadow:
+    0 8px 25px #aa648012;
+
+  text-align: center;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.mirror-eyebrow {
+  color: #a17d8e;
+
+  font-size: 0.6rem;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+  line-height: 1.7;
+  text-transform: uppercase;
+}
+
+.mirror-title {
+  margin: 14px 0;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(2.2rem, 6vw, 3rem);
+  font-weight: 500;
+}
+
+.mirror-subtitle {
+  color: #a17d8e;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ========================================
+   MIRROR DISPLAY
+======================================== */
+
+.mirror-display {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  max-width: 350px;
+
+  margin: 30px auto 10px;
+  padding: 25px 35px;
+}
+
+/* ========================================
+   GOLDEN FRAME
+======================================== */
+
+.mirror-frame {
+  position: relative;
+
+  width: 100%;
+  aspect-ratio: 4 / 5;
+
+  padding: 12px;
+
+  border: 2px solid #b6955a;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #a47d3e 0%,
+    #e8c982 18%,
+    #fff0c4 30%,
+    #b58d49 48%,
+    #efd59a 65%,
+    #d0ad6b 80%,
+    #98703e 100%
+  );
+
+  box-shadow:
+    0 12px 25px #98744e30,
+    inset 0 2px 4px #ffffff90,
+    inset 0 -3px 6px #79552e50;
+}
+
+.mirror-frame-inner {
+  width: 100%;
+  height: 100%;
+
+  padding: 5px;
+
+  border: 1px solid #b6955a;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    145deg,
+    #f7e7bf,
+    #b6955a,
+    #fff0c7
+  );
+
+  box-shadow:
+    inset 0 2px 5px #98744e45;
+}
+
+/* ========================================
+   ORNAMENTS
+======================================== */
+
+.mirror-ornament {
+  position: absolute;
+  z-index: 4;
+
+  left: 50%;
+
+  color: #c5a572;
+
+  font-family: Georgia, serif;
+  font-size: 65px;
+  line-height: 1;
+
+  text-shadow:
+    0 1px 0 #fff2cc,
+    0 2px 1px #98703e,
+    0 4px 5px #98744e30;
+
+  pointer-events: none;
+}
+
+.mirror-ornament--top {
+  top: -4px;
+
+  transform:
+    translateX(-50%)
+    rotate(90deg);
+}
+
+.mirror-ornament--bottom {
+  bottom: -3px;
+
+  transform:
+    translateX(-50%)
+    rotate(-90deg);
+}
+
+/* ========================================
+   REFLECTIVE MIRROR GLASS
+======================================== */
+
+.mirror-glass {
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+  place-items: center;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+
+  border: 1px solid #98703e;
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 35%,
+      #ffffff,
+      transparent 60%
+    ),
+    linear-gradient(
+      145deg,
+      #f9e9ef,
+      #e8d5e8,
+      #f5dce7
+    );
+
+  box-shadow:
+    inset 0 0 25px #98744e30;
+}
+
+.mirror-glow {
+  position: absolute;
+
+  inset: 5%;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    ellipse,
+    #fff4d9b0,
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
+.mirror-shine {
+  position: absolute;
+  z-index: 3;
+
+  top: -20%;
+  left: -40%;
+
+  width: 35%;
+  height: 150%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #ffffff65,
+    transparent
+  );
+
+  transform: rotate(35deg);
+
+  pointer-events: none;
+}
+
+/* A permanent subtle glass reflection. */
+
+.mirror-glass::after {
+  content: "";
+
+  position: absolute;
+  z-index: 2;
+
+  top: 10%;
+  left: 15%;
+
+  width: 25%;
+  height: 55%;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    145deg,
+    #ffffff65,
+    transparent 80%
+  );
+
+  transform: rotate(30deg);
+
+  pointer-events: none;
+}
+
+/* ========================================
+   BOYFRIEND FISH PORTRAIT
+======================================== */
+
+.mirror-fish {
+  position: relative;
+  z-index: 1;
+
+  display: block;
+
+  width: 95%;
+  height: auto;
+  max-height: 75%;
+
+  object-fit: contain;
+
+  filter: drop-shadow(
+    0 8px 8px #854d6930
+  );
+
+  animation: mirror-fish-float
+    4s ease-in-out infinite;
+}
+
+.mirror-reflection-icon {
+  position: absolute;
+  z-index: 4;
+
+  bottom: 17%;
+  left: 50%;
+
+  font-size: 32px;
+
+  transform: translateX(-50%);
+
+  filter: drop-shadow(
+    0 3px 6px #854d6925
+  );
+}
+
+.mirror-glass-heart {
+  position: absolute;
+  z-index: 4;
+
+  bottom: 7%;
+  left: 50%;
+
+  color: #b8799a;
+
+  font-size: 24px;
+
+  transform: translateX(-50%);
+}
+
+/* ========================================
+   FLOATING SPARKLES
+======================================== */
+
+.mirror-sparkle {
+  position: absolute;
+  z-index: 5;
+
+  color: #c5a572;
+
+  font-size: 24px;
+
+  animation: mirror-twinkle
+    3s ease-in-out infinite;
+
+  pointer-events: none;
+}
+
+.mirror-sparkle--one {
+  top: 16%;
+  left: 3%;
+}
+
+.mirror-sparkle--two {
+  top: 25%;
+  right: 2%;
+
+  animation-delay: -1s;
+}
+
+.mirror-sparkle--three {
+  bottom: 25%;
+  left: 2%;
+
+  font-size: 17px;
+
+  animation-delay: -2s;
+}
+
+.mirror-sparkle--four {
+  bottom: 18%;
+  right: 3%;
+
+  font-size: 20px;
+
+  animation-delay: -0.5s;
+}
+
+.mirror-sparkle--five {
+  right: 12%;
+  bottom: 2%;
+
+  color: #c98eaa;
+
+  font-size: 19px;
+
+  animation-delay: -1.5s;
+}
+
+/* ========================================
+   MIRROR CAPTION
+======================================== */
+
+.mirror-caption {
+  margin: 18px 0 25px;
+
+  color: #a17d8e;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ========================================
+   REFLECTION SELECTION
+======================================== */
+
+.mirror-selection-title {
+  margin: 20px 0 16px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.mirror-reflection-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 8px;
+}
+
+.mirror-reflection-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-width: 0;
+  min-height: 85px;
+
+  padding: 12px 6px;
+
+  border: 1px solid #edcedb;
+  border-radius: 12px;
+
+  background: #fffafb;
+
+  color: #854d69;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.mirror-reflection-button:hover {
+  background: #ffe8f0;
+
+  transform: translateY(-3px);
+}
+
+.mirror-reflection-button--active {
+  border-color: #bf789c;
+
+  background: #f1ccdf;
+
+  box-shadow:
+    inset 0 0 0 1px #bf789c;
+}
+
+.mirror-option-icon {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.mirror-option-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.4;
+
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   ROMANTIC REFLECTION LETTER
+======================================== */
+
+.mirror-letter {
+  position: relative;
+
+  margin-top: 25px;
+  padding: 28px 22px;
+
+  border: 1px solid #dfc7a6;
+  border-radius: 15px;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf8,
+    #fff7e9
+  );
+
+  box-shadow:
+    0 5px 15px #98744e10;
+}
+
+.mirror-letter-decoration {
+  margin-bottom: 12px;
+
+  color: #c5a572;
+  font-size: 26px;
+}
+
+.mirror-letter-eyebrow {
+  display: block;
+
+  color: #a68b61;
+
+  font-size: 0.6rem;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.mirror-letter-icon {
+  display: block;
+
+  margin: 18px 0 10px;
+
+  font-size: 36px;
+}
+
+.mirror-letter-title {
+  margin: 14px 0 10px;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(1.7rem, 5vw, 2.2rem);
+  font-weight: 500;
+}
+
+.mirror-letter-subtitle {
+  color: #b08a50;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.mirror-letter-divider {
+  width: 75%;
+  height: 1px;
+
+  margin: 23px auto;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d9bf92,
+    transparent
+  );
+}
+
+.mirror-letter-message {
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.mirror-letter-heart {
+  margin: 20px 0 10px;
+
+  color: #c5a572;
+  font-size: 30px;
+}
+
+.mirror-letter-signature {
+  color: #a58a69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* ========================================
+   REFLECTION NAVIGATION
+======================================== */
+
+.mirror-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+
+  margin: 20px 0;
+}
+
+.mirror-previous,
+.mirror-next {
+  display: grid;
+  place-items: center;
+
+  width: 38px;
+  height: 38px;
+
+  padding: 0;
+
+  border: 1px solid #edcedb;
+  border-radius: 50%;
+
+  background: #fffafb;
+
+  color: #854d69;
+
+  font-size: 24px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.mirror-previous:hover,
+.mirror-next:hover {
+  background: #f1ccdf;
+
+  transform: scale(1.08);
+}
+
+.mirror-counter {
+  color: #a17d8e;
+
+  font-size: 0.8rem;
+}
+
+/* ========================================
+   RANDOM REFLECTION BUTTON
+======================================== */
+
+.mirror-random {
+  display: block;
+
+  width: 100%;
+
+  padding: 14px 12px;
+
+  border: 1px solid #dda7bf;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    145deg,
+    #fffafb,
+    #f5dbe7
+  );
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.05rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.mirror-random:hover {
+  background: #f1ccdf;
+
+  transform: translateY(-2px);
+}
+
+.mirror-random:active {
+  transform: scale(0.98);
+}
+
+/* ========================================
+   PERMANENT DEDICATION
+======================================== */
+
+.mirror-final-dedication {
+  margin-top: 26px;
+  padding: 22px 18px;
+
+  border-top: 1px solid #e8cbd8;
+  border-bottom: 1px solid #e8cbd8;
+}
+
+.mirror-final-dedication > span {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: #c98eaa;
+
+  font-size: 30px;
+}
+
+.mirror-final-dedication p {
+  color: #a17d8e;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.mirror-final-dedication strong {
+  display: block;
+
+  margin-top: 15px;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.mirror-footer {
+  margin: 22px auto 0;
+
+  color: #a17d8e;
+
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* ========================================
+   REVEAL ANIMATIONS
+======================================== */
+
+.mirror-glass--revealing .mirror-shine {
+  animation: mirror-shine-sweep
+    0.9s ease-out both;
+}
+
+.mirror-glass--revealing
+.mirror-reflection-icon {
+  animation: mirror-icon-reveal
+    0.6s ease-out both;
+}
+
+.mirror-letter--revealing {
+  animation: mirror-letter-reveal
+    0.55s ease-out both;
+}
+
+/* ========================================
+   KEYFRAMES
+======================================== */
+
+@keyframes mirror-fish-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes mirror-twinkle {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes mirror-shine-sweep {
+  from {
+    left: -40%;
+  }
+
+  to {
+    left: 130%;
+  }
+}
+
+@keyframes mirror-icon-reveal {
+  from {
+    opacity: 0;
+
+    transform:
+      translateX(-50%)
+      translateY(8px)
+      scale(0.7);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateX(-50%)
+      translateY(0)
+      scale(1);
+  }
+}
+
+@keyframes mirror-letter-reveal {
+  from {
+    opacity: 0.3;
+
+    transform:
+      translateY(8px)
+      scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.through-my-eyes button:focus-visible {
+  outline: 2px solid #854d69;
+  outline-offset: 3px;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .through-my-eyes {
+    padding: 25px 14px;
+  }
+
+  .mirror-display {
+    max-width: 270px;
+
+    padding: 20px 30px;
+  }
+
+  .mirror-frame {
+    padding: 9px;
+  }
+
+  .mirror-ornament {
+    font-size: 50px;
+  }
+
+  .mirror-reflection-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 6px;
+  }
+
+  .mirror-reflection-button {
+    min-height: 78px;
+
+    padding: 10px 5px;
+  }
+
+  .mirror-option-icon {
+    font-size: 24px;
+  }
+
+  .mirror-option-label {
+    font-size: 0.65rem;
+  }
+
+  .mirror-letter {
+    padding: 24px 17px;
+  }
+
+  .mirror-letter-message {
+    font-size: 1.15rem;
+  }
+
+  .mirror-reflection-icon {
+    font-size: 25px;
+  }
+
+  .mirror-glass-heart {
+    font-size: 20px;
+  }
+
+  .mirror-final-dedication strong {
+    font-size: 1.25rem;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .through-my-eyes *,
+  .through-my-eyes *::before,
+  .through-my-eyes *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

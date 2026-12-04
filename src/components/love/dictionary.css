@@ -1,0 +1,725 @@
+/* ========================================
+   DICTIONARY OUTER COVER
+======================================== */
+
+.love-dictionary {
+  position: relative;
+
+  margin: 28px 0;
+  padding: 9px;
+
+  border: 2px solid #b99a65;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #d8bd8c,
+    #f2dfb6,
+    #c5a572
+  );
+
+  color: #98703e;
+
+  box-shadow:
+    0 10px 30px #98744e20,
+    inset 0 0 10px #ffffff50;
+
+  text-align: center;
+}
+
+.love-dictionary [hidden] {
+  display: none !important;
+}
+
+.dictionary-inner {
+  position: relative;
+
+  padding: 28px 22px 22px;
+
+  border: 1px solid #c5a572;
+  border-radius: 5px;
+
+  background:
+    radial-gradient(
+      ellipse at top left,
+      #ffffff80,
+      transparent 60%
+    ),
+    linear-gradient(
+      145deg,
+      #fffdf6,
+      #fff5e3
+    );
+}
+
+/* ========================================
+   DICTIONARY HEADER
+======================================== */
+
+.dictionary-cover-icon {
+  margin-bottom: 12px;
+
+  font-size: 46px;
+
+  filter: drop-shadow(
+    0 4px 5px #98744e25
+  );
+}
+
+.dictionary-eyebrow {
+  color: #a68b61;
+
+  font-size: 0.6rem;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+  line-height: 1.7;
+  text-transform: uppercase;
+}
+
+.dictionary-title {
+  margin: 16px 0 10px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(2rem, 6vw, 2.8rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.dictionary-subtitle {
+  color: #a58a69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.dictionary-ornament {
+  margin: 20px 0;
+
+  color: #c5a572;
+  font-size: 20px;
+}
+
+/* ========================================
+   SEARCH FIELD
+======================================== */
+
+.dictionary-search-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 14px;
+
+  border: 1px solid #dfc7a6;
+  border-radius: 12px;
+
+  background: #fffdf8;
+}
+
+.dictionary-search-icon {
+  font-size: 15px;
+  opacity: 0.7;
+}
+
+.dictionary-search {
+  flex: 1;
+
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #854d69;
+
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.dictionary-search::placeholder {
+  color: #b6a08b;
+}
+
+.dictionary-search-container:focus-within {
+  border-color: #b99a65;
+
+  box-shadow:
+    0 0 0 3px #c5a57225;
+}
+
+/* ========================================
+   ALPHABETICAL NAVIGATION
+======================================== */
+
+.dictionary-alphabet {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+
+  margin: 18px 0 12px;
+}
+
+.dictionary-letter {
+  display: grid;
+  place-items: center;
+
+  min-width: 27px;
+  height: 29px;
+
+  padding: 0 7px;
+
+  border: 1px solid #e4d1ad;
+  border-radius: 5px;
+
+  background: #fffdf7;
+
+  color: #98703e;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.dictionary-letter:hover {
+  background: #f5e8ce;
+}
+
+.dictionary-letter--active {
+  border-color: #b99a65;
+
+  background: #ead6ae;
+
+  color: #795a32;
+}
+
+/* ========================================
+   SCROLLABLE WORD INDEX
+======================================== */
+
+.dictionary-index {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: flex-start;
+  gap: 7px;
+
+  max-height: 115px;
+
+  margin: 12px 0 22px;
+  padding: 5px;
+
+  overflow-y: auto;
+
+  scrollbar-width: thin;
+  scrollbar-color: #d3b98b #f7edd9;
+}
+
+.dictionary-index-word {
+  padding: 8px 11px;
+
+  border: 1px solid #e5d3b4;
+  border-radius: 7px;
+
+  background: #fffdf7;
+
+  color: #98703e;
+
+  font-size: 0.7rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.dictionary-index-word:hover {
+  background: #f6e8cd;
+}
+
+.dictionary-index-word--active {
+  border-color: #bc9857;
+
+  background: #ead6ae;
+
+  color: #795a32;
+}
+
+.dictionary-empty {
+  margin: 15px 0 22px;
+
+  color: #a58a69;
+
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+/* ========================================
+   ANTIQUE BOOK
+======================================== */
+
+.dictionary-book {
+  position: relative;
+
+  padding: 0 0 9px;
+
+  border-radius: 5px;
+
+  background: repeating-linear-gradient(
+    to bottom,
+    #e8d5b3 0px,
+    #e8d5b3 1px,
+    #fff8e9 1px,
+    #fff8e9 3px
+  );
+
+  box-shadow:
+    0 6px 12px #98744e20;
+
+  perspective: 1200px;
+}
+
+.dictionary-page {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 300px;
+
+  padding: 26px 24px 20px;
+
+  border: 1px solid #dfc7a6;
+  border-radius: 4px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #c5a57212,
+      transparent 5%,
+      transparent 97%,
+      #c5a5720a
+    ),
+    #fffdf7;
+
+  text-align: left;
+
+  transform-origin: left center;
+}
+
+/* ========================================
+   DICTIONARY WORD
+======================================== */
+
+.dictionary-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.dictionary-word {
+  margin: 0;
+
+  color: #89663b;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(2rem, 6vw, 2.7rem);
+  font-weight: 600;
+  line-height: 1.15;
+
+  overflow-wrap: anywhere;
+}
+
+.dictionary-page-ornament {
+  flex-shrink: 0;
+
+  color: #c5a572;
+  font-size: 30px;
+}
+
+.dictionary-pronunciation {
+  margin: 9px 0 0;
+
+  color: #b19a7b;
+
+  font-family: Georgia, serif;
+  font-size: 0.85rem;
+}
+
+.dictionary-word-type {
+  margin: 10px 0 0;
+
+  color: #a58a69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+.dictionary-page-divider {
+  height: 1px;
+
+  margin: 18px 0;
+
+  background: linear-gradient(
+    90deg,
+    #d9bf92,
+    #e8d2bb,
+    transparent
+  );
+}
+
+/* ========================================
+   DEFINITIONS
+======================================== */
+
+.dictionary-definitions {
+  margin: 0;
+  padding: 0 0 0 25px;
+
+  list-style: decimal;
+}
+
+.dictionary-definition {
+  margin-bottom: 16px;
+  padding-left: 5px;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.25rem;
+  line-height: 1.7;
+}
+
+.dictionary-definition::marker {
+  color: #b7985e;
+
+  font-weight: 700;
+}
+
+/* ========================================
+   RELATED WORDS
+======================================== */
+
+.dictionary-see-also {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px;
+
+  margin: 10px 0 18px;
+}
+
+.dictionary-see-also-label {
+  color: #a58a69;
+
+  font-size: 0.75rem;
+  font-style: italic;
+}
+
+.dictionary-related-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.dictionary-related-word {
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #ad7891;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 0.95rem;
+  font-style: italic;
+
+  text-decoration: underline;
+  text-decoration-color: #d9b2c4;
+  text-underline-offset: 3px;
+
+  cursor: pointer;
+}
+
+.dictionary-related-word:hover {
+  color: #854d69;
+}
+
+.dictionary-related-text {
+  color: #a58a69;
+
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+/* ========================================
+   PAGE FOOTER
+======================================== */
+
+.dictionary-page-footer {
+  margin-top: auto;
+  padding-top: 20px;
+
+  text-align: center;
+}
+
+.dictionary-page-heart {
+  margin-bottom: 10px;
+
+  color: #c5a572;
+  font-size: 18px;
+}
+
+.dictionary-page-number {
+  color: #a58a69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 0.75rem;
+
+  letter-spacing: 1px;
+}
+
+/* ========================================
+   PAGE NAVIGATION
+======================================== */
+
+.dictionary-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin: 20px 0;
+}
+
+.dictionary-previous,
+.dictionary-next {
+  padding: 9px 12px;
+
+  border: 1px solid #dfc7a6;
+  border-radius: 8px;
+
+  background: #fffdf7;
+
+  color: #98703e;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.dictionary-previous:hover,
+.dictionary-next:hover {
+  background: #ead6ae;
+}
+
+.dictionary-page-counter {
+  color: #a58a69;
+  font-size: 0.75rem;
+}
+
+/* ========================================
+   RANDOM WORD BUTTON
+======================================== */
+
+.dictionary-random {
+  display: block;
+
+  width: 100%;
+  padding: 14px;
+
+  border: 1px solid #c5a572;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    145deg,
+    #fff5df,
+    #efdfbf
+  );
+
+  color: #98703e;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.dictionary-random:hover {
+  background: #ead6ae;
+
+  transform: translateY(-2px);
+}
+
+.dictionary-random:active {
+  transform: scale(0.98);
+}
+
+/* ========================================
+   DEDICATION
+======================================== */
+
+.dictionary-footer {
+  max-width: 370px;
+
+  margin: 22px auto 10px;
+
+  color: #a58a69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.dictionary-edition {
+  color: #b6a08b;
+
+  font-size: 0.6rem;
+
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ========================================
+   PAGE TURN ANIMATIONS
+======================================== */
+
+.dictionary-page--forward {
+  animation: dictionary-turn-forward
+    0.45s ease-out both;
+}
+
+.dictionary-page--backward {
+  animation: dictionary-turn-backward
+    0.45s ease-out both;
+}
+
+@keyframes dictionary-turn-forward {
+  from {
+    opacity: 0.25;
+
+    transform:
+      rotateY(-12deg)
+      translateX(8px);
+
+    box-shadow:
+      8px 0 15px #98744e20;
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      rotateY(0)
+      translateX(0);
+
+    box-shadow: none;
+  }
+}
+
+@keyframes dictionary-turn-backward {
+  from {
+    opacity: 0.25;
+
+    transform:
+      rotateY(12deg)
+      translateX(-8px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      rotateY(0)
+      translateX(0);
+  }
+}
+
+/* ========================================
+   KEYBOARD ACCESSIBILITY
+======================================== */
+
+.love-dictionary button:focus-visible {
+  outline: 2px solid #98703e;
+  outline-offset: 3px;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .love-dictionary {
+    padding: 6px;
+  }
+
+  .dictionary-inner {
+    padding: 24px 13px 20px;
+  }
+
+  .dictionary-page {
+    min-height: 260px;
+
+    padding: 22px 15px 18px;
+  }
+
+  .dictionary-definition {
+    font-size: 1.1rem;
+  }
+
+  .dictionary-word {
+    font-size: 2rem;
+  }
+
+  .dictionary-index {
+    max-height: 105px;
+  }
+
+  .dictionary-index-word {
+    font-size: 0.65rem;
+
+    padding: 7px 9px;
+  }
+
+  .dictionary-eyebrow {
+    letter-spacing: 1.2px;
+  }
+
+  .dictionary-previous,
+  .dictionary-next {
+    font-size: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dictionary-page--forward,
+  .dictionary-page--backward {
+    animation: none;
+  }
+
+  .love-dictionary button {
+    transition: none;
+  }
+}

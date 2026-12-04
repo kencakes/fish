@@ -32,6 +32,10 @@ import { FishComparison } from "./components/ranking/FishComparison";
 
 import { LegendaryProfile } from "./components/ranking/LegendaryProfile";
 
+import { LoveDictionary } from "./components/love/LoveDictionary";
+
+import { ThroughMyEyes } from "./components/love/ThroughMyEyes";
+
 import "./App.css";
 
 export function App(): HTMLElement {
@@ -68,6 +72,10 @@ export function App(): HTMLElement {
   HandsomenessCertificate(),
 
   ReasonsILoveYou(),
+  
+  LoveDictionary(),
+
+  ThroughMyEyes(),
 
   TrophyCabinet(),
 
