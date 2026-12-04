@@ -36,6 +36,8 @@ import { LoveDictionary } from "./components/love/LoveDictionary";
 
 import { ThroughMyEyes } from "./components/love/ThroughMyEyes";
 
+import { RelationshipMuseum } from "./components/love/RelationshipMuseum";
+
 import "./App.css";
 
 export function App(): HTMLElement {
@@ -76,6 +78,8 @@ export function App(): HTMLElement {
   LoveDictionary(),
 
   ThroughMyEyes(),
+
+  RelationshipMuseum(),
 
   TrophyCabinet(),
 
