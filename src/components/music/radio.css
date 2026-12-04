@@ -1,0 +1,1192 @@
+/* ========================================
+   RADIO SECTION
+======================================== */
+
+.boyfriend-radio {
+  position: relative;
+
+  margin: 28px 0;
+  padding: 28px 22px;
+
+  border: 1px solid #d9c1db;
+  border-radius: 22px;
+
+  background:
+    radial-gradient(
+      ellipse at top,
+      #ffffff80,
+      transparent 65%
+    ),
+    linear-gradient(
+      145deg,
+      #fcf7fc,
+      #f1e5f4
+    );
+
+  color: #854d69;
+
+  box-shadow:
+    0 8px 25px #987b9f18;
+
+  text-align: center;
+}
+
+.boyfriend-radio *,
+.boyfriend-radio *::before,
+.boyfriend-radio *::after {
+  box-sizing: border-box;
+}
+
+.boyfriend-radio [hidden],
+.aquarium-musical-notes [hidden] {
+  display: none !important;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.radio-eyebrow {
+  color: #a184a1;
+
+  font-size: 0.6rem;
+  font-weight: 700;
+
+  letter-spacing: 1.8px;
+  line-height: 1.7;
+  text-transform: uppercase;
+}
+
+.radio-title {
+  margin: 15px 0 12px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(2.2rem, 6vw, 3rem);
+  font-weight: 500;
+}
+
+.radio-subtitle {
+  color: #a184a1;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+.radio-ornament {
+  margin: 22px 0;
+
+  color: #b899c3;
+  font-size: 23px;
+}
+
+/* ========================================
+   VINTAGE RECORD PLAYER
+======================================== */
+
+.radio-player {
+  padding: 18px;
+
+  border: 1px solid #cbb1d1;
+  border-radius: 18px;
+
+  background: linear-gradient(
+    145deg,
+    #eadceb,
+    #dbc7e2
+  );
+
+  box-shadow:
+    inset 0 0 0 3px #ffffff30,
+    0 8px 20px #987b9f15;
+}
+
+.radio-turntable {
+  position: relative;
+
+  width: 100%;
+  max-width: 380px;
+
+  aspect-ratio: 4 / 3;
+
+  margin: 0 auto 20px;
+
+  overflow: hidden;
+
+  border: 1px solid #bca3c1;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    145deg,
+    #f6edf6,
+    #e8d9eb
+  );
+
+  box-shadow:
+    inset 0 2px 6px #ffffff80,
+    0 5px 12px #987b9f25;
+}
+
+/* ========================================
+   VINYL RECORD
+======================================== */
+
+.radio-vinyl {
+  position: absolute;
+
+  top: 9%;
+  left: 7%;
+
+  width: 64%;
+  aspect-ratio: 1;
+
+  border: 2px solid #28242e;
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff12,
+      transparent 35%,
+      #ffffff08 55%,
+      transparent 75%
+    ),
+    #28242e;
+
+  box-shadow:
+    0 5px 12px #00000035;
+
+  animation: radio-vinyl-spin
+    5s linear infinite;
+
+  animation-play-state: paused;
+}
+
+.radio-vinyl-grooves {
+  position: absolute;
+
+  inset: 5%;
+
+  border-radius: 50%;
+
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0,
+    transparent 5px,
+    #ffffff12 6px,
+    #ffffff12 7px
+  );
+}
+
+.radio-vinyl-label {
+  position: absolute;
+
+  inset: 32%;
+
+  display: grid;
+  place-items: center;
+
+  border: 2px solid #e7bcd5;
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    #e5b3cf,
+    #b8799a
+  );
+}
+
+.radio-record-heart {
+  color: #fff3f7;
+
+  font-family: Georgia, serif;
+  font-size: clamp(22px, 7vw, 42px);
+
+  transform: translateY(-4px);
+}
+
+.radio-record-hole {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #e8d9eb;
+
+  transform: translate(-50%, -50%);
+}
+
+/* ========================================
+   RECORD PLAYER TONEARM
+======================================== */
+
+.radio-tonearm {
+  position: absolute;
+  z-index: 3;
+
+  top: 10%;
+  right: 12%;
+
+  width: 8%;
+  height: 65%;
+
+  transform-origin: 50% 12%;
+  transform: rotate(-8deg);
+
+  transition: transform 0.6s ease;
+}
+
+.radio-tonearm-base {
+  position: absolute;
+
+  top: 0;
+  left: 50%;
+
+  width: 115%;
+  aspect-ratio: 1;
+
+  border: 1px solid #97839f;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    145deg,
+    #e5d7e8,
+    #a58cae
+  );
+
+  transform: translateX(-50%);
+}
+
+.radio-tonearm-stick {
+  position: absolute;
+
+  top: 13%;
+  left: 38%;
+
+  width: 25%;
+  height: 68%;
+
+  border-radius: 8px;
+
+  background: linear-gradient(
+    90deg,
+    #9c87a5,
+    #e0cfe4,
+    #b09cb7
+  );
+
+  box-shadow:
+    1px 2px 4px #00000025;
+}
+
+.radio-tonearm-needle {
+  position: absolute;
+
+  top: 75%;
+  left: 50%;
+
+  width: 65%;
+  height: 15%;
+
+  border-radius: 3px;
+
+  background: #927a9b;
+
+  transform:
+    translateX(-50%)
+    rotate(15deg);
+}
+
+.radio-turntable-brand {
+  position: absolute;
+
+  right: 8%;
+  bottom: 8%;
+
+  color: #a184a1;
+
+  font-size: 0.6rem;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.radio-power-light {
+  position: absolute;
+
+  right: 8%;
+  bottom: 22%;
+
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+
+  background: #bfaac4;
+}
+
+.radio-turntable-sparkle {
+  position: absolute;
+
+  right: 7%;
+  top: 43%;
+
+  color: #c5a572;
+
+  font-size: 20px;
+}
+
+/* ========================================
+   PLAYING STATE
+======================================== */
+
+.boyfriend-radio--playing .radio-vinyl {
+  animation-play-state: running;
+}
+
+.boyfriend-radio--playing .radio-tonearm {
+  transform: rotate(30deg);
+}
+
+.boyfriend-radio--playing
+.radio-power-light {
+  background: #edb3cd;
+
+  box-shadow:
+    0 0 10px #e6a3c4;
+}
+
+/* ========================================
+   RADIO LCD DISPLAY
+======================================== */
+
+.radio-display {
+  padding: 18px 14px;
+
+  border: 1px solid #d9c1db;
+  border-radius: 12px;
+
+  background: #fff9ff;
+}
+
+.radio-display-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.radio-on-air {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #a184a1;
+
+  font-size: 0.65rem;
+}
+
+.radio-on-air i {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #c3adca;
+}
+
+.boyfriend-radio--playing
+.radio-on-air i {
+  background: #d78caa;
+
+  box-shadow:
+    0 0 8px #d78caa;
+}
+
+.radio-frequency {
+  color: #a184a1;
+
+  font-family: monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.radio-station-icon {
+  margin: 18px 0 10px;
+
+  font-size: 34px;
+}
+
+.radio-display-label {
+  display: block;
+
+  color: #a184a1;
+
+  font-size: 0.6rem;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.radio-station-name {
+  margin: 12px 0;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.radio-station-description {
+  color: #a184a1;
+
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ========================================
+   MUSIC EQUALIZER
+======================================== */
+
+.radio-equalizer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  height: 30px;
+
+  margin-top: 15px;
+}
+
+.radio-equalizer span {
+  width: 4px;
+  height: 24px;
+
+  border-radius: 6px;
+
+  background: #d0a6ce;
+
+  transform: scaleY(0.25);
+
+  animation: radio-equalizer-bounce
+    0.8s ease-in-out infinite alternate;
+
+  animation-play-state: paused;
+}
+
+.radio-equalizer span:nth-child(2n) {
+  animation-delay: -0.3s;
+}
+
+.radio-equalizer span:nth-child(3n) {
+  animation-delay: -0.6s;
+}
+
+.boyfriend-radio--playing
+.radio-equalizer span {
+  animation-play-state: running;
+}
+
+/* ========================================
+   MUSIC SOURCE SWITCH
+======================================== */
+
+.radio-source-switch {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 6px;
+
+  margin-top: 18px;
+}
+
+.radio-source-switch button {
+  padding: 10px 6px;
+
+  border: 1px solid #cbb1d1;
+  border-radius: 8px;
+
+  background: #fff9ff80;
+
+  color: #854d69;
+
+  font-size: 0.75rem;
+
+  cursor: pointer;
+}
+
+.radio-source-switch
+.radio-source--active {
+  border-color: #b899c3;
+
+  background: #fff9ff;
+
+  font-weight: 700;
+}
+
+/* ========================================
+   LOCAL MUSIC PLAYER
+======================================== */
+
+.radio-local-player {
+  margin-top: 20px;
+}
+
+.radio-now-playing {
+  margin: 20px 0 16px;
+}
+
+.radio-track-title {
+  margin: 10px 0 5px;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.3rem;
+}
+
+.radio-track-artist {
+  color: #a184a1;
+
+  font-size: 0.8rem;
+}
+
+/* ========================================
+   PROGRESS AND VOLUME SLIDERS
+======================================== */
+
+.radio-seek,
+.radio-volume {
+  display: block;
+
+  width: 100%;
+  height: 5px;
+
+  accent-color: #b8799a;
+
+  cursor: pointer;
+}
+
+.radio-time-row {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 8px;
+
+  color: #a184a1;
+
+  font-size: 0.7rem;
+}
+
+.radio-volume-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 20px 0;
+}
+
+.radio-volume-row > span {
+  font-size: 0.8rem;
+}
+
+.radio-volume-value {
+  min-width: 30px;
+
+  color: #854d69;
+
+  font-size: 0.7rem !important;
+}
+
+/* ========================================
+   PLAYBACK BUTTONS
+======================================== */
+
+.radio-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  margin: 20px 0;
+}
+
+.radio-controls button {
+  display: grid;
+  place-items: center;
+
+  width: 38px;
+  height: 38px;
+
+  padding: 0;
+
+  border: 1px solid #cbb1d1;
+  border-radius: 50%;
+
+  background: #f5eaf5;
+
+  color: #854d69;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.radio-controls button:hover {
+  background: #fcebf7;
+
+  transform: scale(1.08);
+}
+
+.radio-controls .radio-play {
+  width: 58px;
+  height: 58px;
+
+  border-color: #b8799a;
+
+  background: linear-gradient(
+    145deg,
+    #deb6d0,
+    #c58eae
+  );
+
+  color: #fff8fc;
+
+  font-size: 23px;
+
+  box-shadow:
+    0 4px 10px #854d6925;
+}
+
+.radio-controls .radio-shuffle--active {
+  border-color: #b8799a;
+
+  background: #e7bdd8;
+
+  color: #854d69;
+}
+
+.radio-playback-error {
+  margin: 12px 0;
+
+  color: #a34769;
+
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+/* ========================================
+   TRACK LIST
+======================================== */
+
+.radio-track-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  max-height: 200px;
+
+  overflow-y: auto;
+}
+
+.radio-track-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  padding: 10px;
+
+  border: 1px solid #d9c1db;
+  border-radius: 8px;
+
+  background: #fff9ff80;
+
+  color: #854d69;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.radio-track-button--active {
+  border-color: #b899c3;
+
+  background: #fff9ff;
+}
+
+.radio-track-number {
+  flex-shrink: 0;
+
+  width: 20px;
+
+  color: #a184a1;
+
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.radio-track-details {
+  min-width: 0;
+}
+
+.radio-track-details strong {
+  display: block;
+
+  font-size: 0.8rem;
+
+  overflow-wrap: anywhere;
+}
+
+.radio-track-details small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #a184a1;
+
+  font-size: 0.65rem;
+}
+
+/* ========================================
+   SPOTIFY PLAYER
+======================================== */
+
+.radio-spotify-player {
+  margin-top: 18px;
+}
+
+.radio-spotify-container iframe {
+  display: block;
+
+  width: 100%;
+
+  border: none;
+  border-radius: 12px;
+}
+
+.radio-spotify-caption {
+  margin-top: 12px;
+
+  color: #a184a1;
+
+  font-size: 0.7rem;
+  font-style: italic;
+}
+
+/* ========================================
+   EMPTY STATION
+======================================== */
+
+.radio-empty {
+  padding: 25px 14px 12px;
+}
+
+.radio-empty-icon {
+  font-size: 30px;
+}
+
+.radio-empty p {
+  margin: 15px 0 10px;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.radio-empty > span:last-child {
+  color: #a184a1;
+
+  font-size: 0.7rem;
+  font-style: italic;
+}
+
+/* ========================================
+   ROMANTIC SONG DEDICATION
+======================================== */
+
+.radio-dedication {
+  margin-top: 22px;
+  padding: 24px 18px;
+
+  border: 1px solid #dfc7a6;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    145deg,
+    #fffdf7,
+    #fff4e5
+  );
+}
+
+.radio-dedication-icon {
+  margin-bottom: 12px;
+
+  font-size: 36px;
+}
+
+.radio-dedication-message {
+  margin: 18px 0;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.radio-dedication-signature {
+  color: #a58a69;
+
+  font-size: 0.75rem;
+  font-style: italic;
+}
+
+/* ========================================
+   RADIO STATION SELECTION
+======================================== */
+
+.radio-stations-heading {
+  margin: 28px 0 18px;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.radio-station-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.radio-station-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  padding: 14px;
+
+  border: 1px solid #dfc5df;
+  border-radius: 12px;
+
+  background: #fff9ff;
+
+  color: #854d69;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.radio-station-card:hover {
+  background: #f5e6f4;
+
+  transform: translateY(-2px);
+}
+
+.radio-station-card--active {
+  border-color: #b899c3;
+
+  background: #ead8eb;
+
+  box-shadow:
+    inset 0 0 0 1px #b899c3;
+}
+
+.radio-card-icon {
+  flex-shrink: 0;
+
+  font-size: 27px;
+}
+
+.radio-card-details {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.radio-card-name {
+  display: block;
+
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.radio-card-description {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #a184a1;
+
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+.radio-card-frequency {
+  display: block;
+
+  margin-top: 7px;
+
+  color: #a184a1;
+
+  font-family: monospace;
+  font-size: 0.65rem;
+}
+
+.radio-card-indicator {
+  color: #b899c3;
+
+  font-size: 20px;
+
+  opacity: 0;
+}
+
+.radio-station-card--active
+.radio-card-indicator {
+  opacity: 1;
+}
+
+/* ========================================
+   RADIO FOOTER
+======================================== */
+
+.radio-footer {
+  margin-top: 24px;
+
+  color: #a184a1;
+}
+
+.radio-footer > span {
+  color: #b899c3;
+
+  font-size: 23px;
+}
+
+.radio-footer p {
+  margin: 12px 0;
+
+  color: #854d69;
+
+  font-family: var(--font-heading, Georgia);
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.radio-footer small {
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+/* ========================================
+   AQUARIUM MUSICAL NOTES
+======================================== */
+
+.aquarium-musical-notes {
+  position: absolute;
+  z-index: 12;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+}
+
+.aquarium-music-note {
+  position: absolute;
+
+  color: #fff0f8;
+
+  opacity: 0;
+
+  text-shadow:
+    0 0 6px #b899c3,
+    0 0 12px #ffffff80;
+
+  animation: radio-note-float
+    3.2s ease-out forwards;
+
+  pointer-events: none;
+}
+
+.aquarium-radio-label {
+  position: absolute;
+
+  bottom: 14px;
+  left: 50%;
+
+  padding: 5px 12px;
+
+  border: 1px solid #ffffff80;
+  border-radius: 20px;
+
+  background: #fffaf5b0;
+
+  color: #854d69;
+
+  font-size: 0.65rem;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  transform: translateX(-50%);
+}
+
+.aquarium--night .aquarium-radio-label {
+  background: #d9c1dbb0;
+
+  color: #665475;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes radio-vinyl-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes radio-equalizer-bounce {
+  from {
+    transform: scaleY(0.25);
+  }
+
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes radio-note-float {
+  0% {
+    opacity: 0;
+
+    transform:
+      translate(0, 10px)
+      rotate(-15deg)
+      scale(0.8);
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  75% {
+    opacity: 0.8;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform:
+      translate(
+        var(--note-drift, 15px),
+        -150px
+      )
+      rotate(20deg)
+      scale(1.1);
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.boyfriend-radio button:focus-visible,
+.boyfriend-radio input:focus-visible {
+  outline: 2px solid #854d69;
+  outline-offset: 3px;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .boyfriend-radio {
+    padding: 25px 14px;
+  }
+
+  .radio-player {
+    padding: 12px;
+  }
+
+  .radio-station-name {
+    font-size: 1.4rem;
+  }
+
+  .radio-controls {
+    gap: 10px;
+  }
+
+  .radio-card-icon {
+    font-size: 24px;
+  }
+
+  .radio-card-name {
+    font-size: 0.8rem;
+  }
+
+  .radio-card-description {
+    font-size: 0.65rem;
+  }
+
+  .radio-station-card {
+    padding: 12px 10px;
+  }
+
+  .radio-dedication-message {
+    font-size: 1.15rem;
+  }
+
+  .radio-spotify-container {
+    margin-inline: -8px;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .boyfriend-radio *,
+  .aquarium-musical-notes * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .aquarium-music-note {
+    display: none;
+  }
+}
