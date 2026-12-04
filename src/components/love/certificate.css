@@ -1,0 +1,559 @@
+/* ========================================
+   ROYAL CERTIFICATE
+======================================== */
+
+.handsomeness-certificate {
+  position: relative;
+
+  margin: 30px 0;
+  padding: 10px;
+
+  border: 2px solid #c5a572;
+  border-radius: 8px;
+
+  background:
+    radial-gradient(
+      ellipse at top left,
+      #ffffff80,
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse at bottom right,
+      #e6c99750,
+      transparent 60%
+    ),
+    linear-gradient(
+      145deg,
+      #fffaf0,
+      #f5e8cc,
+      #fff8e9
+    );
+
+  color: #98703e;
+
+  box-shadow:
+    0 10px 30px #9a744b18,
+    inset 0 0 30px #ffffff60;
+
+  text-align: center;
+}
+
+.certificate-inner {
+  position: relative;
+
+  padding: 35px 24px 24px;
+
+  border: 1px solid #c5a572;
+}
+
+/* ========================================
+   DECORATIVE CORNERS
+======================================== */
+
+.certificate-corner {
+  position: absolute;
+
+  color: #b89a65;
+  font-size: 32px;
+  line-height: 1;
+
+  pointer-events: none;
+}
+
+.certificate-corner--tl {
+  top: 6px;
+  left: 6px;
+}
+
+.certificate-corner--tr {
+  top: 6px;
+  right: 6px;
+
+  transform: scaleX(-1);
+}
+
+.certificate-corner--bl {
+  bottom: 6px;
+  left: 6px;
+
+  transform: scaleY(-1);
+}
+
+.certificate-corner--br {
+  bottom: 6px;
+  right: 6px;
+
+  transform: scale(-1);
+}
+
+/* ========================================
+   CERTIFICATE HEADER
+======================================== */
+
+.royal-certificate-crown {
+  margin-bottom: 12px;
+
+  color: #b7985e;
+  font-size: 58px;
+
+  text-shadow: 0 3px 6px #b7985e25;
+}
+
+.royal-certificate-eyebrow {
+  font-size: 0.65rem;
+  font-weight: 700;
+
+  letter-spacing: 2.5px;
+  line-height: 1.8;
+  text-transform: uppercase;
+
+  color: #a68b61;
+}
+
+.certificate-ornament {
+  margin: 15px 0;
+
+  color: #b89a65;
+  font-size: 18px;
+}
+
+.royal-certificate-title {
+  max-width: 460px;
+
+  margin: 12px auto 24px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 500;
+  line-height: 1.1;
+
+  color: #89663b;
+}
+
+/* ========================================
+   RECIPIENT
+======================================== */
+
+.certificate-introduction {
+  font-size: 0.85rem;
+
+  color: #a58a69;
+}
+
+.certificate-recipient {
+  margin: 18px 0 8px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 6vw, 2.8rem);
+  font-style: italic;
+  font-weight: 600;
+
+  color: var(--rosewood);
+}
+
+/* ========================================
+   FISH PORTRAIT
+======================================== */
+
+.certificate-portrait {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  max-width: 360px;
+
+  margin: 25px auto;
+  padding: 24px 15px;
+
+  background: radial-gradient(
+    ellipse at center,
+    #e8c77a60,
+    #f5e6bd30 50%,
+    transparent 75%
+  );
+}
+
+.certificate-fish-image {
+  position: relative;
+  z-index: 2;
+
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  filter: drop-shadow(
+    0 12px 10px #9a744b30
+  );
+
+  user-select: none;
+  pointer-events: none;
+}
+
+/* ========================================
+   GOLDEN PORTRAIT SPARKLES
+======================================== */
+
+.certificate-sparkle {
+  position: absolute;
+  z-index: 3;
+
+  color: #c5a572;
+  font-size: 24px;
+
+  text-shadow: 0 0 10px #fff3bd;
+
+  animation: certificate-twinkle
+    3s ease-in-out infinite;
+
+  pointer-events: none;
+}
+
+.sparkle-one {
+  top: 15%;
+  left: 5%;
+}
+
+.sparkle-two {
+  top: 25%;
+  right: 0;
+
+  font-size: 17px;
+
+  animation-delay: -1s;
+}
+
+.sparkle-three {
+  bottom: 15%;
+  left: 12%;
+
+  font-size: 16px;
+
+  animation-delay: -2s;
+}
+
+.sparkle-four {
+  bottom: 12%;
+  right: 8%;
+
+  animation-delay: -1.5s;
+}
+
+/* ========================================
+   OFFICIAL DECLARATION
+======================================== */
+
+.certificate-declaration {
+  max-width: 460px;
+
+  margin: 20px auto;
+
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  line-height: 1.65;
+
+  color: #98703e;
+}
+
+/* ========================================
+   OFFICIAL RECORD
+======================================== */
+
+.certificate-record {
+  margin: 25px 0;
+  padding: 12px 18px;
+
+  border-top: 1px solid #d5bd90;
+  border-bottom: 1px solid #d5bd90;
+
+  background: #e7d3a426;
+}
+
+.certificate-record-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 11px 0;
+
+  border-bottom: 1px solid #d5bd9050;
+
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.certificate-record-row:last-child {
+  border-bottom: none;
+}
+
+.certificate-record-row dt {
+  color: #a58a69;
+}
+
+.certificate-record-row dd {
+  margin: 0;
+
+  color: #89663b;
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ========================================
+   ROMANTIC DEDICATION
+======================================== */
+
+.certificate-dedication {
+  max-width: 420px;
+
+  margin: 25px auto;
+
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-style: italic;
+  line-height: 1.6;
+
+  color: var(--rosewood);
+}
+
+/* ========================================
+   ROYAL GOLDEN SEAL
+======================================== */
+
+.certificate-seal {
+  position: relative;
+
+  width: 112px;
+  height: 145px;
+
+  margin: 30px auto;
+}
+
+.seal-medallion {
+  position: absolute;
+  z-index: 2;
+
+  top: 0;
+  left: 0;
+
+  display: grid;
+  place-items: center;
+
+  width: 112px;
+  height: 112px;
+
+  border: 3px double #a88742;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #f8e4ae,
+    #d7ad5d,
+    #f1d48b,
+    #c69b48
+  );
+
+  box-shadow:
+    0 5px 12px #96713c30,
+    inset 0 0 6px #fff5d0;
+}
+
+.seal-medallion-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 88px;
+  height: 88px;
+
+  border: 1px dashed #a88742;
+  border-radius: 50%;
+
+  background: #f5dfa4;
+
+  color: #94703b;
+}
+
+.seal-text {
+  font-size: 0.55rem;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.seal-heart {
+  font-size: 38px;
+  line-height: 1.1;
+}
+
+/* Pink ribbons beneath the seal */
+
+.seal-ribbon {
+  position: absolute;
+  z-index: 1;
+
+  top: 70px;
+
+  width: 36px;
+  height: 70px;
+
+  background: linear-gradient(
+    #c88da6,
+    #a65d7d
+  );
+
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 100%,
+    50% 80%,
+    0 100%
+  );
+
+  box-shadow: 0 5px 10px #854d6925;
+}
+
+.seal-ribbon--left {
+  left: 23px;
+
+  transform: rotate(20deg);
+}
+
+.seal-ribbon--right {
+  right: 23px;
+
+  transform: rotate(-20deg);
+}
+
+/* ========================================
+   SIGNATURES
+======================================== */
+
+.certificate-signatures {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+
+  margin: 25px 0;
+}
+
+.certificate-signature {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.signature-value {
+  display: block;
+
+  padding-bottom: 10px;
+
+  border-bottom: 1px solid #c5a572;
+
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-style: italic;
+
+  color: var(--rosewood);
+}
+
+.signature-label {
+  font-size: 0.65rem;
+
+  color: #a58a69;
+}
+
+/* ========================================
+   CERTIFICATE SERIAL NUMBER
+======================================== */
+
+.certificate-serial {
+  margin: 25px 0 8px;
+
+  font-size: 0.65rem;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+
+  color: #ad9678;
+}
+
+.certificate-disclaimer {
+  font-size: 0.65rem;
+  font-style: italic;
+  line-height: 1.7;
+
+  color: #ad9678;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes certificate-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .handsomeness-certificate {
+    padding: 6px;
+  }
+
+  .certificate-inner {
+    padding: 28px 15px 20px;
+  }
+
+  .certificate-corner {
+    font-size: 24px;
+  }
+
+  .royal-certificate-eyebrow {
+    font-size: 0.55rem;
+    letter-spacing: 1.5px;
+  }
+
+  .certificate-record {
+    padding: 8px 10px;
+  }
+
+  .certificate-record-row {
+    font-size: 0.72rem;
+  }
+
+  .certificate-signatures {
+    gap: 15px;
+  }
+
+  .signature-value {
+    font-size: 1rem;
+  }
+
+  .certificate-declaration {
+    font-size: 1.2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .certificate-sparkle {
+    animation: none;
+    opacity: 1;
+  }
+}

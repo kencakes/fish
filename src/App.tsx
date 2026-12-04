@@ -12,7 +12,29 @@ import { Plaque } from "./components/love/Plaque";
 import { LoveNote } from "./components/love/LoveNote";
 import { AffectionCounter } from "./components/love/AffectionCounter";
 
+import { HandsomenessScanner } from "./components/scanner/HandsomenessScanner";
+
+import { Wardrobe } from "./components/wardrobe/Wardrobe";
+
+import { Achievements } from "./components/achievements/Achievements";
+import { AchievementToast } from "./components/achievements/AchievementToast";
+
 import { createElement } from "./utils/dom";
+
+import { OceanSearch } from "./components/ranking/OceanSearch";
+import { HandsomenessCertificate } from "./components/love/HandsomenessCertificate";
+
+import { ReasonsILoveYou } from "./components/love/ReasonsILoveYou";
+
+import { TrophyCabinet } from "./components/love/TrophyCabinet";
+
+import { FishComparison } from "./components/ranking/FishComparison";
+
+import { LegendaryProfile } from "./components/ranking/LegendaryProfile";
+
+import { LoveDictionary } from "./components/love/LoveDictionary";
+
+import { ThroughMyEyes } from "./components/love/ThroughMyEyes";
 
 import "./App.css";
 
@@ -23,16 +45,48 @@ export function App(): HTMLElement {
   );
 
   app.append(
-    Header(),
-    Aquarium(),
-    Plaque(),
-    CareStats(),
-    CareActions(),
-    PermanentStats(),
-    LoveNote(),
-    AffectionCounter(),
-    Footer()
-  );
+  Header(),
+
+  Aquarium(),
+
+  Plaque(),
+
+  CareStats(),
+
+  CareActions(),
+
+  AffectionCounter(),
+
+  HandsomenessScanner(),
+
+  OceanSearch(),
+
+  FishComparison(),
+
+  LegendaryProfile(),
+
+  Wardrobe(),
+
+  PermanentStats(),
+
+  HandsomenessCertificate(),
+
+  ReasonsILoveYou(),
+  
+  LoveDictionary(),
+
+  ThroughMyEyes(),
+
+  TrophyCabinet(),
+
+  Achievements(),
+
+  LoveNote(),
+
+  Footer(),
+
+  AchievementToast()
+);
 
   return app;
 }

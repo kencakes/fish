@@ -4,6 +4,7 @@ import { ParticleEffects } from "./ParticleEffects";
 
 import { subscribe } from "../../game/state";
 import { createElement } from "../../utils/dom";
+import { FishThoughts } from "./FishThoughts";
 
 import "./aquarium.css";
 
@@ -67,6 +68,7 @@ export function Aquarium(): HTMLElement {
     moon,
     Bubbles(),
     Fish(),
+    FishThoughts(),
     message,
     ParticleEffects()
   );
