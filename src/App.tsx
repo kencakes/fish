@@ -53,13 +53,13 @@ export function App(): HTMLElement {
 
   Aquarium(),
 
-  Plaque(),
-
   CareStats(),
 
   CareActions(),
 
   AffectionCounter(),
+
+  Plaque(),
 
   HandsomenessScanner(),
 
