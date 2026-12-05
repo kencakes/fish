@@ -27,7 +27,7 @@ export const radioStations: RadioStation[] = [
 
     frequency: "88.8",
 
-    spotifyUrl: "",
+    spotifyUrl: "https://open.spotify.com/playlist/1PblYGVDFyTxUvN39x1d4H?si=abd9164979e34b0d",
 
     tracks: [],
   },
