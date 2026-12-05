@@ -38,6 +38,8 @@ import { ThroughMyEyes } from "./components/love/ThroughMyEyes";
 
 import { RelationshipMuseum } from "./components/love/RelationshipMuseum";
 
+import { BoyfriendRadio } from "./components/music/BoyfriendRadio";
+
 import "./App.css";
 
 export function App(): HTMLElement {
@@ -51,13 +53,13 @@ export function App(): HTMLElement {
 
   Aquarium(),
 
-  Plaque(),
-
   CareStats(),
 
   CareActions(),
 
   AffectionCounter(),
+
+  Plaque(),
 
   HandsomenessScanner(),
 
@@ -80,6 +82,8 @@ export function App(): HTMLElement {
   ThroughMyEyes(),
 
   RelationshipMuseum(),
+
+  BoyfriendRadio(),
 
   TrophyCabinet(),
 
