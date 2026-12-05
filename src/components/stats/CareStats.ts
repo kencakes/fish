@@ -1,6 +1,6 @@
 import { subscribe } from "../../game/state";
 
-import "./stats.css";
+import "./careStats.css";
 
 export function CareStats(): HTMLElement {
   const section = document.createElement("section");

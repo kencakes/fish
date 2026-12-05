@@ -27,7 +27,7 @@ export const radioStations: RadioStation[] = [
 
     frequency: "88.8",
 
-    spotifyUrl: "",
+    spotifyUrl: "https://open.spotify.com/playlist/1PblYGVDFyTxUvN39x1d4H?si=abd9164979e34b0d",
 
     tracks: [],
   },
@@ -41,7 +41,7 @@ export const radioStations: RadioStation[] = [
 
     frequency: "69.420",
 
-    spotifyUrl: "",
+    spotifyUrl: "https://open.spotify.com/playlist/2aM4Bf6WfKBeyLKnRo2av0?si=c7909c68c5664404",
 
     tracks: [],
   },
@@ -55,7 +55,7 @@ export const radioStations: RadioStation[] = [
 
     frequency: "96.9",
 
-    spotifyUrl: "",
+    spotifyUrl: "https://open.spotify.com/playlist/34YXCaYQHyVOrJXUaODlVb?si=21479855c4c64fdf",
 
     tracks: [],
   },
@@ -69,7 +69,7 @@ export const radioStations: RadioStation[] = [
 
     frequency: "100.0",
 
-    spotifyUrl: "",
+    spotifyUrl: "https://open.spotify.com/playlist/7mPXFR1UpdYIBdss90L2hz?si=a2706b73a4e84384",
 
     tracks: [],
   },
@@ -83,7 +83,7 @@ export const radioStations: RadioStation[] = [
 
     frequency: "104.2",
 
-    spotifyUrl: "",
+    spotifyUrl: "https://open.spotify.com/playlist/3uMJ8BpvTwZmA2XQH8yCQs?si=125d7118616e4bff",
 
     tracks: [],
   },
@@ -97,7 +97,7 @@ export const radioStations: RadioStation[] = [
 
     frequency: "108.0",
 
-    spotifyUrl: "https://open.spotify.com/playlist/4VOtEkepd8MZA4IEfLyd4a?si=5fe97d1f63654b3b",
+    spotifyUrl: "https://open.spotify.com/playlist/0BzE7j0lHMuHsQejNZANJG?si=ef3d0605411c4552",
 
     tracks: [],
   },
