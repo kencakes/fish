@@ -1,0 +1,137 @@
+/* ========================================
+   CARE STATISTICS
+======================================== */
+
+.care-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+
+  width: 100%;
+
+  margin: 18px 0 20px;
+  padding: 0 4px;
+
+  box-sizing: border-box;
+}
+
+.care-stats .care-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+
+  min-width: 0;
+  width: 100%;
+}
+
+/* ========================================
+   LABELS AND PERCENTAGES
+======================================== */
+
+.care-stats .care-stat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  width: 100%;
+}
+
+.care-stats .care-stat-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  color: #854d69;
+
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.care-stats .care-stat-value {
+  flex-shrink: 0;
+
+  color: #854d69;
+
+  font-size: 0.85rem;
+  font-weight: 700;
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* ========================================
+   PROGRESS BARS
+======================================== */
+
+.care-stats .care-stat-track {
+  position: relative;
+
+  width: 100%;
+  height: 7px;
+
+  overflow: hidden;
+
+  border: none;
+  border-radius: 20px;
+
+  background: #e6d5d9;
+
+  box-shadow: none;
+}
+
+.care-stats .care-stat-fill {
+  display: block;
+
+  width: 0;
+  height: 100%;
+
+  border-radius: 20px;
+
+  box-shadow: none;
+
+  transition: width 0.4s ease;
+}
+
+/* Cleanliness — turquoise */
+
+.care-stats .cleanliness-fill {
+  background: #79b9c3;
+}
+
+/* Full tummy — sage green */
+
+.care-stats .fullness-fill {
+  background: #a6bd90;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 480px) {
+  .care-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    margin: 16px 0;
+  }
+
+  .care-stats .care-stat-label,
+  .care-stats .care-stat-value {
+    font-size: 0.75rem;
+  }
+
+  .care-stats .care-stat-track {
+    height: 6px;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .care-stats .care-stat-fill {
+    transition: none;
+  }
+}
